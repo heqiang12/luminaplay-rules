@@ -42,6 +42,7 @@ def build_index(repo_root: Path, plugins_dir: Path) -> dict[str, Any]:
             "cms_json": ("config", "searchPath"),
             "xpath": ("config", "searchUrl"),
             "js_rule": ("config", "script"),
+            "quark_pan_search": ("config", "searchUrl"),
         }
         if data["engine"] in engine_required:
             section, field = engine_required[data["engine"]]

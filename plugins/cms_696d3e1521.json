@@ -13,7 +13,7 @@
   "author": "community",
   "description": "标准苹果CMS JSON 采集源",
   "baseUrl": "https://cj.rycjapi.com/api.php/provide/vod",
-  "priority": 107,
+  "priority": 117,
   "headers": {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
   },

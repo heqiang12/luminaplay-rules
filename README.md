@@ -19,8 +19,8 @@ https://raw.githubusercontent.com/heqiang12/luminaplay-rules/main/index.json
 
 | 引擎 | 数量 | 来源 |
 |---|---|---|
-| `cms_json` | 9 | 公开苹果CMS v10 采集接口，`?ac=detail&wd=` 返回 JSON 且 `vod_play_url` 是直链 m3u8 |
-| `js_rule` | 83 | [gaotianliuyun/gao](https://github.com/gaotianliuyun/gao) 的 DRPY2 规则，脚本已内嵌，host 体检存活 |
+| `cms_json` | 19 | 实测国内直连可用的苹果CMS v10 采集接口（含非凡、红牛、极速、电影天堂、魔都、速播、U酷、豪华、光速、金鹰、iKun、暴风等），直出 m3u8 |
+| `js_rule` | 86 | 含「易搜夸克 4K网盘」聚合搜索源（配合星幕 v1.1.0+ 夸克直连引擎自动展开原画 4K 分集）、手写 JS 源与 [gaotianliuyun/gao](https://github.com/gaotianliuyun/gao) DRPY2 规则 |
 
 DRPY 脚本内嵌在规则 JSON 的 `config.script` 里，不走远程 `scriptUrl`，
 所以断网或 GitHub 被墙时已安装的规则照常可用。

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T04:16:21Z",
+  "updatedAt": "2026-12-11T09:59:05Z",
   "plugins": [
     {
       "id": "cms_10ee9009c3",
@@ -17,7 +17,7 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_10ee9009c3.json",
-      "sha256": "d44190ed9039a51666cbe7d09be2451d69592c2364407eb23a6c3694aba2deb3"
+      "sha256": "560541b8bf5434c26d5c119f0e3838eb8a1612187148bdc41b21edbaf5ee0b3a"
     },
     {
       "id": "cms_2d16563dc7",
@@ -34,7 +34,41 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_2d16563dc7.json",
-      "sha256": "e1117715bc38add267d1c1213ebc61eba055934b069462f986c6789e5d26ea9b"
+      "sha256": "ec3a32bbeca4d3d576a7a5e1935124113a53151b1d1a226163dbe21d58e01026"
+    },
+    {
+      "id": "cms_35992a676b",
+      "name": "极速资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_35992a676b.json",
+      "sha256": "45bbae63dbaddcfb8f2593058fdfce6b392077caeb1fe851e6c6fdc3a1be9cef"
+    },
+    {
+      "id": "cms_4115fcb406",
+      "name": "金鹰资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_4115fcb406.json",
+      "sha256": "3c8ac7d792bb8d141d475491c74c5492ab8146e0d92dd3516eaa651b95617f96"
     },
     {
       "id": "cms_58d50e4cfc",
@@ -51,7 +85,24 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_58d50e4cfc.json",
-      "sha256": "6e98c9a9ea9f4c85624650fcb2e57c57f428ba99edf0d610f158462bb389a4ec"
+      "sha256": "454bd7df6bb08ad248f487698e932b3d2a21dcfd781eb3a55c9fff049167bfa7"
+    },
+    {
+      "id": "cms_5ffb6e9a09",
+      "name": "魔都资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_5ffb6e9a09.json",
+      "sha256": "cb793ae00615e03db429530575c3a7762a3f97c65613422fdc66e3937e34b1c7"
     },
     {
       "id": "cms_696d3e1521",
@@ -68,7 +119,41 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_696d3e1521.json",
-      "sha256": "6d1f59c7e5d9b2d67d184cc4b0562aad45f64d3af04d3106bd7b4e3e357a73a2"
+      "sha256": "b0060e96f43e703c5c187e0bbf5b1ca071f3f790539c9900e6ea273eff7ecfd1"
+    },
+    {
+      "id": "cms_6a2f559636",
+      "name": "速播资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_6a2f559636.json",
+      "sha256": "0b63cc174c66620af97911e66e30f7e3ae48c7f002f02ecdf7ba50e224a5e2f2"
+    },
+    {
+      "id": "cms_790172e095",
+      "name": "红牛资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_790172e095.json",
+      "sha256": "4b841a98a229c39c668c263ff6ae55498b43f03e5947c98b4a51819fc4d3dbe4"
     },
     {
       "id": "cms_7d6472ada2",
@@ -85,7 +170,7 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_7d6472ada2.json",
-      "sha256": "e41c348339329f9551ea6b90a68fa55e8337d9c3d7f1179d41724ab7ca0b66b3"
+      "sha256": "5f4c57d9d2524dc03281040cdcaaff74fd97e164239b7042961d63efd527b6cf"
     },
     {
       "id": "cms_84e8ae98e2",
@@ -102,7 +187,7 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_84e8ae98e2.json",
-      "sha256": "2d5e1ed6b19178c31031f3745de86de4d50a582ca50681552e912fa3355f777e"
+      "sha256": "8f8f25777d576b6130a42e13db475cc8058db94064e49ccad327d92389d6577d"
     },
     {
       "id": "cms_8e529b2089",
@@ -119,7 +204,7 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_8e529b2089.json",
-      "sha256": "dcf60431f802cbe261d5ffc2bd27b1a1dd09f7fea2e0049186ebe07410bde407"
+      "sha256": "78a7229c1169ae5920994091e6c8f7d723159d4a7f4027a3a76ad84bd6a424bd"
     },
     {
       "id": "cms_b7990671ab",
@@ -136,7 +221,58 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_b7990671ab.json",
-      "sha256": "297365cebdd5b78552c26c37fa73aa95f8c9e7938997e3e480f789903c70578d"
+      "sha256": "fb35198bfa891cc49c3566a722e637ceb32856939d315805c31bacccffefbbb4"
+    },
+    {
+      "id": "cms_bd3c050039",
+      "name": "豪华资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_bd3c050039.json",
+      "sha256": "7f07c9a6eb7015d588fc83b8d1559377e7e1de09c7fa2e028be8e6f98c6eacd1"
+    },
+    {
+      "id": "cms_cc855a82f4",
+      "name": "电影天堂",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_cc855a82f4.json",
+      "sha256": "8b4f086f21cab63df3ca710e39cdcb6259d7c554f84d00c50b06b5d8a40c961b"
+    },
+    {
+      "id": "cms_d48b3a506f",
+      "name": "非凡资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_d48b3a506f.json",
+      "sha256": "79464d3672de07b02c3ebdde3afdac0a05c178e20e0886d0cacdab48187ba520"
     },
     {
       "id": "cms_d6abf09efc",
@@ -153,7 +289,41 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_d6abf09efc.json",
-      "sha256": "c5d67658d595a1eac0451030c2d95e8c5bd6b5249dfffeecc509655f310afe96"
+      "sha256": "6b63b165003b67ae45bced63229acdc54e83f5f6642bac15f9650e2424956fab"
+    },
+    {
+      "id": "cms_e07039e4e8",
+      "name": "U酷资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_e07039e4e8.json",
+      "sha256": "56ca56bb7a19d57be2018e6aaf67bef71284dd0ed37206f0ab53b71b3ec86987"
+    },
+    {
+      "id": "cms_fc4bc5d92b",
+      "name": "光速资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_fc4bc5d92b.json",
+      "sha256": "3bab7118ca637f97ce43cac1e6404d8ebd1e246af00bbcdf0f120a4af4971009"
     },
     {
       "id": "drpy_02005436ef",
@@ -1596,6 +1766,23 @@
       "description": "手写标准 JS 规则（https://www.libvio.lat）",
       "file": "plugins/js_libvio_d51743.json",
       "sha256": "9a2fa43dc505ba1c49f657f60c8c48bd99ce9587a15571ef53e8c7dc1a10a437"
+    },
+    {
+      "id": "js_pansou_quark_738ba7",
+      "name": "易搜夸克 4K网盘",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "handwritten",
+      "description": "手写标准 JS 规则（https://so.252035.xyz）",
+      "file": "plugins/js_pansou_quark_738ba7.json",
+      "sha256": "47e8ebac2e0b72312df28c90f9021cd9d343e2593822d6e312133b7eed39bf9a"
     }
   ]
 }

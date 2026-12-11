@@ -1,0 +1,28 @@
+{
+  "id": "js_pansou_quark_738ba7",
+  "name": "易搜夸克 4K网盘",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "handwritten",
+  "description": "手写标准 JS 规则（https://so.252035.xyz）",
+  "baseUrl": "https://so.252035.xyz",
+  "priority": 20,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+  },
+  "playHeaders": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Referer": "https://so.252035.xyz/"
+  },
+  "config": {
+    "jsMode": "standard",
+    "script": "// 易搜夸克 4K 网盘聚合搜索源（基于开源 PanSou 公开接口，与饭太硬易搜同源）\n// 自动过滤电子书/文档/音频等非视频噪声，优先排序 4K/2160P/HDR/杜比/高码全集资源，\n// 返回的夸克分享链接由星幕 v1.1.0+ 内置夸克直连引擎自动展开全部分集并 VIP 原画播放。\nconst META = {\n  name: '易搜夸克 4K网盘',\n  host: 'https://so.252035.xyz',\n};\n\nconst COMMON_HEADERS = {\n  'User-Agent':\n    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',\n  'Content-Type': 'application/json',\n  'Accept': 'application/json, text/plain, */*',\n  'Referer': META.host + '/',\n};\n\nconst NOISE_RE =\n  /(?:epub|mobi|azw3|pdf|docx?|xlsx?|pptx?|txt|mp3|flac|wav|apk|exe|dmg|zip|rar|7z|小说|电子书|精校|全本|读客|书单|原著|漫画|绘本|有声书|广播剧|音频|教程|课程|课件|壁纸|软件|游戏|插件|源码|B0[0-9A-Z]{8})/i;\n\nconst VIDEO_BOOST_RE =\n  /(?:4k|2160p|hdr|杜比|dolby|原盘|remux|高码|蓝光|1080p|bluray|web-?dl|全集|更至|更新|完结|合集|国语|粤语|中字|双语|电影|剧集|动漫|番剧|综艺|第\\d+季|s0\\d|ep?\\d+)/i;\n\nfunction extractPwdId(url) {\n  const m = String(url || '').match(/pan\\.quark\\.cn\\/s\\/([a-zA-Z0-9]+)/i);\n  return m ? m[1] : '';\n}\n\nfunction buildShareUrl(rawUrl, password) {\n  const pwdId = extractPwdId(rawUrl);\n  if (!pwdId) return '';\n  const base = 'https://pan.quark.cn/s/' + pwdId;\n  const pwd = String(password || '').trim();\n  if (pwd && /^[a-zA-Z0-9]{4}$/.test(pwd)) {\n    return base + '?pwd=' + pwd;\n  }\n  return base;\n}\n\nfunction scoreItem(note, datetime) {\n  let score = 0;\n  const n = String(note || '');\n  if (/4k|2160p/i.test(n)) score += 30;\n  if (/hdr|杜比|dolby|原盘|remux|高码/i.test(n)) score += 20;\n  if (/1080p|蓝光|全集|合集|完结|更至/i.test(n)) score += 12;\n  if (VIDEO_BOOST_RE.test(n)) score += 8;\n  if (String(datetime || '').indexOf('2026') === 0 || String(datetime || '').indexOf('2025') === 0) {\n    score += 5;\n  }\n  return score;\n}\n\nfunction cleanNoteTitle(note, fallback) {\n  let s = String(note || '').replace(/[\\r\\n\\t]+/g, ' ').replace(/\\s+/g, ' ').trim();\n  if (!s) s = fallback;\n  if (s.length > 48) s = s.slice(0, 48) + '…';\n  return s;\n}\n\nasync function search(keyword) {\n  const kw = String(keyword || '').trim();\n  if (!kw) return [];\n\n  const body = await post(META.host + '/api/search', {\n    headers: COMMON_HEADERS,\n    body: JSON.stringify({\n      kw: kw,\n      res: 'merge',\n      cloud_types: ['quark'],\n    }),\n  });\n\n  let parsed;\n  try {\n    parsed = JSON.parse(body);\n  } catch (e) {\n    return [];\n  }\n\n  const rawList =\n    (parsed &&\n      parsed.data &&\n      parsed.data.merged_by_type &&\n      parsed.data.merged_by_type.quark) ||\n    [];\n  if (!Array.isArray(rawList) || rawList.length === 0) return [];\n\n  const seenPwd = {};\n  const candidates = [];\n\n  for (let i = 0; i < rawList.length; i++) {\n    const it = rawList[i];\n    if (!it || !it.url) continue;\n    const note = String(it.note || '').trim();\n    if (NOISE_RE.test(note)) continue;\n\n    const pwdId = extractPwdId(it.url);\n    if (!pwdId || seenPwd[pwdId]) continue;\n    seenPwd[pwdId] = true;\n\n    const shareUrl = buildShareUrl(it.url, it.password);\n    if (!shareUrl) continue;\n\n    const dateTag = String(it.datetime || '').slice(0, 10);\n    const qualityTag = /4k|2160p/i.test(note)\n      ? '夸克4K'\n      : /1080p|蓝光/i.test(note)\n        ? '夸克1080P'\n        : '夸克原画';\n\n    candidates.push({\n      shareUrl: shareUrl,\n      title: cleanNoteTitle(note, kw),\n      remarks: dateTag ? qualityTag + ' · ' + dateTag : qualityTag,\n      score: scoreItem(note, it.datetime),\n    });\n  }\n\n  candidates.sort(function (a, b) {\n    return b.score - a.score;\n  });\n\n  const top = candidates.slice(0, 12);\n  if (top.length === 0) return [];\n\n  const results = [];\n\n  // 首条聚合前 3 个最高评分的夸克分享作为多线路合集，避免单个分享失效\n  if (top.length >= 2) {\n    const bundleUrls = top.slice(0, 3).map(function (x) {\n      return x.shareUrl;\n    });\n    results.push({\n      id: 'bundle::' + bundleUrls.join('|'),\n      title: kw + '（夸克4K多线路精选）',\n      remarks: '夸克精选 · ' + bundleUrls.length + ' 条备用分享',\n    });\n  }\n\n  for (let i = 0; i < top.length; i++) {\n    results.push({\n      id: top[i].shareUrl,\n      title: top[i].title,\n      remarks: top[i].remarks,\n    });\n  }\n\n  return results;\n}\n\nasync function detail(id) {\n  const raw = String(id || '').trim();\n  if (!raw) return { routes: [] };\n\n  if (raw.indexOf('bundle::') === 0) {\n    const urls = raw\n      .slice(8)\n      .split('|')\n      .map(function (s) {\n        return s.trim();\n      })\n      .filter(function (s) {\n        return s.length > 0;\n      });\n    const routes = [];\n    for (let i = 0; i < urls.length; i++) {\n      routes.push({\n        name: '夸克精选线路 ' + (i + 1),\n        episodes: [{ title: '夸克网盘资源', url: urls[i] }],\n      });\n    }\n    return { routes: routes };\n  }\n\n  return {\n    routes: [\n      {\n        name: '夸克原画',\n        episodes: [{ title: '夸克网盘资源', url: raw }],\n      },\n    ],\n  };\n}\n\nasync function play(flag, id) {\n  return { url: id, parse: 0 };\n}\n"
+  }
+}

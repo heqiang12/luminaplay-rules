@@ -44,6 +44,16 @@ ALL_CATEGORIES = ["movie", "tv", "anime", "variety"]
 # ---------------------------------------------------------------------------
 CMS_SOURCES = [
     # name, api
+    ("非凡资源", "https://cj.ffzyapi.com/api.php/provide/vod"),
+    ("红牛资源", "https://www.hongniuzy2.com/api.php/provide/vod"),
+    ("极速资源", "https://jszyapi.com/api.php/provide/vod/from/jsm3u8/at/json"),
+    ("电影天堂", "http://caiji.dyttzyapi.com/api.php/provide/vod"),
+    ("魔都资源", "https://www.mdzyapi.com/api.php/provide/vod"),
+    ("速播资源", "https://subocaiji.com/api.php/provide/vod"),
+    ("U酷资源", "https://api.ukuapi88.com/api.php/provide/vod"),
+    ("豪华资源", "https://hhzyapi.com/api.php/provide/vod"),
+    ("光速资源", "https://api.guangsuapi.com/api.php/provide/vod"),
+    ("金鹰资源", "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json"),
     ("iKun资源", "https://ikunzyapi.com/api.php/provide/vod"),
     ("猫眼资源", "https://api.maoyanapi.top/api.php/provide/vod"),
     ("最大资源", "https://api.zuidapi.com/api.php/provide/vod"),
