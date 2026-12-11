@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T03:03:41Z",
+  "updatedAt": "2026-12-11T04:16:21Z",
   "plugins": [
     {
       "id": "cms_10ee9009c3",
@@ -1565,6 +1565,37 @@
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_fff520298e.json",
       "sha256": "a582eedb026023ad4578cc4412dfa023cb8245dd59b69f93cf799cc988e32b3c"
+    },
+    {
+      "id": "js_hanjuquan_293726",
+      "name": "韩迷影视",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "tv",
+        "movie"
+      ],
+      "author": "handwritten",
+      "description": "手写标准 JS 规则（https://www.hanjuquan.com）",
+      "file": "plugins/js_hanjuquan_293726.json",
+      "sha256": "fd20c6249ad7c01a5de62552b7b3d9777c72e8293ccf2627e17936a7b2aef0ab"
+    },
+    {
+      "id": "js_libvio_d51743",
+      "name": "立播 LIBVIO",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "author": "handwritten",
+      "description": "手写标准 JS 规则（https://www.libvio.lat）",
+      "file": "plugins/js_libvio_d51743.json",
+      "sha256": "9a2fa43dc505ba1c49f657f60c8c48bd99ce9587a15571ef53e8c7dc1a10a437"
     }
   ]
 }

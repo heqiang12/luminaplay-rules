@@ -1,0 +1,26 @@
+{
+  "id": "js_hanjuquan_293726",
+  "name": "韩迷影视",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "tv",
+    "movie"
+  ],
+  "author": "handwritten",
+  "description": "手写标准 JS 规则（https://www.hanjuquan.com）",
+  "baseUrl": "https://www.hanjuquan.com",
+  "priority": 105,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+  },
+  "playHeaders": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Referer": "https://www.hanjuquan.com/"
+  },
+  "config": {
+    "jsMode": "standard",
+    "script": "// 韩迷影视（饭太硬 #10 韩迷┃外剧 对应的真实站点）\n// 站点：https://www.hanjuquan.com  自研前端，服务端渲染，播放地址在 data-sources 属性里\nconst META = {\n  name: '韩迷影视',\n  host: 'https://www.hanjuquan.com',\n};\n\nconst COMMON_HEADERS = {\n  'User-Agent':\n    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',\n  'Referer': META.host + '/',\n};\n\nasync function search(keyword) {\n  const url = META.host + '/search?wd=' + encodeURIComponent(keyword);\n  const html = await request(url, { headers: COMMON_HEADERS });\n  const results = [];\n\n  for (const card of pdfa(html, '.video-card')) {\n    const title = pdfh(card, '.video-title&&Text');\n    const link = pd(card, '.video-thumb&&href', META.host);\n    if (!title || !link) continue;\n\n    const meta = pdfh(card, '.video-meta&&Text');\n    const yearMatch = meta.match(/\\d{4}/);\n\n    results.push({\n      id: link,\n      title: title,\n      poster: pd(card, '.video-thumb&&img&&src', META.host),\n      remarks: pdfh(card, '.video-episode&&Text'),\n      year: yearMatch ? yearMatch[0] : '',\n    });\n  }\n  return results;\n}\n\nasync function detail(id) {\n  const html = await request(id, { headers: COMMON_HEADERS });\n  const routes = [];\n\n  for (const box of pdfa(html, '.play-source')) {\n    const name = pdfh(box, '.play-source-name&&Text') || '线路' + (routes.length + 1);\n    const episodes = [];\n\n    for (const item of pdfa(box, 'a.play-item')) {\n      const link = pd(item, 'a&&href', META.host);\n      if (!link) continue;\n      episodes.push({\n        title: pdfh(item, 'a&&Text') || '第' + (episodes.length + 1) + '集',\n        url: link,\n      });\n    }\n\n    if (episodes.length > 0) routes.push({ name: name, episodes: episodes });\n  }\n  return { routes: routes };\n}\n\nasync function play(flag, id) {\n  const html = await request(id, { headers: COMMON_HEADERS });\n\n  // 播放页把播放地址放在 data-sources 属性里，引号被转义成 &#34;\n  const holder = html.match(/data-sources=\"([^\"]+)\"/);\n  if (holder) {\n    const raw = holder[1].replace(/&#34;|&quot;/g, '\"').replace(/&amp;/g, '&');\n    try {\n      const list = JSON.parse(raw);\n      if (list && list.length > 0 && list[0].url) {\n        return { url: list[0].url, headers: COMMON_HEADERS, parse: 0 };\n      }\n    } catch (e) {\n      // 落到下面的正则兜底\n    }\n  }\n\n  const direct = html.match(/https?:\\/\\/[^\"'\\s<>]+\\.(?:m3u8|mp4)[^\"'\\s<>]*/i);\n  if (direct) return { url: direct[0], headers: COMMON_HEADERS, parse: 0 };\n\n  return { url: id, headers: COMMON_HEADERS, parse: 1 };\n}\n"
+  }
+}

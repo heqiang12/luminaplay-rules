@@ -1,0 +1,27 @@
+{
+  "id": "js_libvio_d51743",
+  "name": "立播 LIBVIO",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime"
+  ],
+  "author": "handwritten",
+  "description": "手写标准 JS 规则（https://www.libvio.lat）",
+  "baseUrl": "https://www.libvio.lat",
+  "priority": 106,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+  },
+  "playHeaders": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Referer": "https://www.libvio.lat/"
+  },
+  "config": {
+    "jsMode": "standard",
+    "script": "// LIBVIO（饭太硬 #13 立播┃不卡 对应的真实站点）\n// 站点：https://www.libvio.lat  苹果CMS v10 + stui 模板\n// 搜索走 /index.php/ajax/suggest JSON 接口；播放页地址为 AES 加密，交给 WebView 嗅探\nconst META = {\n  name: '立播 LIBVIO',\n  host: 'https://www.libvio.lat',\n};\n\nconst COMMON_HEADERS = {\n  'User-Agent':\n    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',\n  'Referer': META.host + '/',\n};\n\nasync function search(keyword) {\n  const url =\n    META.host + '/index.php/ajax/suggest?mid=1&limit=20&wd=' + encodeURIComponent(keyword);\n  const body = await request(url, { headers: COMMON_HEADERS });\n\n  let data;\n  try {\n    data = JSON.parse(body);\n  } catch (e) {\n    return [];\n  }\n\n  const list = (data && data.list) || [];\n  const results = [];\n  for (const item of list) {\n    if (!item || !item.id || !item.name) continue;\n    results.push({\n      id: META.host + '/detail/' + item.id + '.html',\n      title: item.name,\n      poster: item.pic || '',\n    });\n  }\n  return results;\n}\n\nasync function detail(id) {\n  const html = await request(id, { headers: COMMON_HEADERS });\n  const routes = [];\n\n  // 线路名在 .stui-vodlist__head 的 h3 里，紧跟一个 .stui-content__playlist 列表，\n  // 两边的节点数量并不相等，所以直接按 HTML 顺序成对匹配\n  const routeRe =\n    /<div class=\"stui-vodlist__head\">[\\s\\S]*?<h3[^>]*>([\\s\\S]*?)<\\/h3>[\\s\\S]*?<ul class=\"stui-content__playlist[^\"]*\">([\\s\\S]*?)<\\/ul>/g;\n  const epRe = /<a href=\"([^\"]+)\"[^>]*>([\\s\\S]*?)<\\/a>/g;\n\n  let m;\n  while ((m = routeRe.exec(html)) !== null) {\n    const name = m[1].replace(/<[^>]+>/g, '').trim() || '线路' + (routes.length + 1);\n    const episodes = [];\n\n    let e;\n    epRe.lastIndex = 0;\n    while ((e = epRe.exec(m[2])) !== null) {\n      const href = e[1];\n      const title = e[2].replace(/<[^>]+>/g, '').trim();\n      if (!href || href.indexOf('/play/') < 0) continue;\n      episodes.push({\n        title: title || '第' + (episodes.length + 1) + '集',\n        url: href.indexOf('http') === 0 ? href : META.host + href,\n      });\n    }\n\n    if (episodes.length > 0) routes.push({ name: name, episodes: episodes });\n  }\n\n  return { routes: routes };\n}\n\nasync function play(flag, id) {\n  // 播放页里 player_aaaa 的 url 字段是加密的，直接交给星幕内置 WebView 嗅探真实 m3u8\n  return { url: id, headers: COMMON_HEADERS, parse: 1 };\n}\n"
+  }
+}
