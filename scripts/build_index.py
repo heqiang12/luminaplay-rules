@@ -23,7 +23,9 @@ def build_index(repo_root: Path, plugins_dir: Path) -> dict[str, Any]:
 
     entries: list[dict[str, Any]] = []
     for json_file in sorted(plugins_dir.glob("*.json")):
-        raw_bytes = json_file.read_bytes()
+        # 统一按 LF 计算校验值：Windows 工作区是 CRLF，但 Git 远端按 .gitattributes 存 LF，
+        # 若直接对本地字节做 sha256，客户端下载后会校验失败
+        raw_bytes = json_file.read_bytes().replace(b"\r\n", b"\n")
         data = json.loads(raw_bytes.decode("utf-8"))
         sha256 = hashlib.sha256(raw_bytes).hexdigest()
 

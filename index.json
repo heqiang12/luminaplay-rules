@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T02:59:53Z",
+  "updatedAt": "2026-12-11T03:03:41Z",
   "plugins": [
     {
       "id": "cms_10ee9009c3",
@@ -17,7 +17,7 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_10ee9009c3.json",
-      "sha256": "dbfbccd64546ced1926a70f2d093b95bc6b672113e986877fc6ccbe1f1c86f72"
+      "sha256": "d44190ed9039a51666cbe7d09be2451d69592c2364407eb23a6c3694aba2deb3"
     },
     {
       "id": "cms_2d16563dc7",
@@ -34,7 +34,7 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_2d16563dc7.json",
-      "sha256": "810912dfd7287af228a28fb2048dcd50b52c9957b21c30e3e8685bd565b35b53"
+      "sha256": "e1117715bc38add267d1c1213ebc61eba055934b069462f986c6789e5d26ea9b"
     },
     {
       "id": "cms_58d50e4cfc",
@@ -51,7 +51,7 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_58d50e4cfc.json",
-      "sha256": "8cb7a00d0dda48e352229aeeb4a821b04e799069897450056eb6aac8879a1f01"
+      "sha256": "6e98c9a9ea9f4c85624650fcb2e57c57f428ba99edf0d610f158462bb389a4ec"
     },
     {
       "id": "cms_696d3e1521",
@@ -68,7 +68,7 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_696d3e1521.json",
-      "sha256": "1c66b126bdf9fd5519299ed91ff56375c45b86407bf024b3a666df8ca717b505"
+      "sha256": "6d1f59c7e5d9b2d67d184cc4b0562aad45f64d3af04d3106bd7b4e3e357a73a2"
     },
     {
       "id": "cms_7d6472ada2",
@@ -85,7 +85,7 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_7d6472ada2.json",
-      "sha256": "48ad53e66dde28e89d1848d73bccf52f91457df2b44950b92377165b3c0a7a04"
+      "sha256": "e41c348339329f9551ea6b90a68fa55e8337d9c3d7f1179d41724ab7ca0b66b3"
     },
     {
       "id": "cms_84e8ae98e2",
@@ -102,7 +102,7 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_84e8ae98e2.json",
-      "sha256": "79d256a299a66a9920933c3aecd1b80aa4d72259061231df45c5f696ee5b0fd6"
+      "sha256": "2d5e1ed6b19178c31031f3745de86de4d50a582ca50681552e912fa3355f777e"
     },
     {
       "id": "cms_8e529b2089",
@@ -119,7 +119,7 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_8e529b2089.json",
-      "sha256": "2ff62f85521e2b42db4af269cea33ed6b6d293bed1d365f2d9e501a0cb8356b7"
+      "sha256": "dcf60431f802cbe261d5ffc2bd27b1a1dd09f7fea2e0049186ebe07410bde407"
     },
     {
       "id": "cms_b7990671ab",
@@ -136,7 +136,7 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_b7990671ab.json",
-      "sha256": "20f99b44fa23da05c9fbfca12bc7a664c5f543ac7f10454779848cd13ae80bea"
+      "sha256": "297365cebdd5b78552c26c37fa73aa95f8c9e7938997e3e480f789903c70578d"
     },
     {
       "id": "cms_d6abf09efc",
@@ -153,7 +153,7 @@
       "author": "community",
       "description": "标准苹果CMS JSON 采集源",
       "file": "plugins/cms_d6abf09efc.json",
-      "sha256": "b4fa408b006e649cd9e8241b5f9984dafdee1defb6f16058d5be7851302a9709"
+      "sha256": "c5d67658d595a1eac0451030c2d95e8c5bd6b5249dfffeecc509655f310afe96"
     },
     {
       "id": "drpy_02005436ef",
@@ -170,7 +170,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_02005436ef.json",
-      "sha256": "1125cfaf19de138244e2474184c269792f64d925e5c90e3201369fc116c23bf1"
+      "sha256": "b90f4a4cf3c1d5483d65bc44e3e9ed7836f181675f116f7744d7655fd3be192a"
     },
     {
       "id": "drpy_037c7cae48",
@@ -187,7 +187,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_037c7cae48.json",
-      "sha256": "94b1334c41cbf528013293fd810c4d15e52b2a5a5236c9962d077b8905dce49b"
+      "sha256": "d408950f7639a89d01b86d9e4df414d682ebed29ddac3d528fc4d3d5273b745e"
     },
     {
       "id": "drpy_0d6395f078",
@@ -204,7 +204,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_0d6395f078.json",
-      "sha256": "6132519a9c2ec10f70a02acc8768a8988cdf427575ecf42471e459ef23e553a2"
+      "sha256": "d4b824fb71effac02780a65acb456ea37ab1a9e7df654d0df26c8cf0d46bad18"
     },
     {
       "id": "drpy_1317b89bb6",
@@ -221,7 +221,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_1317b89bb6.json",
-      "sha256": "b3748e5f8985c506cabd4ce33de96c6599524097c682072f9117513f179972d8"
+      "sha256": "f4fd2dc02f13c090126aff1b5a9ff181cd618e94404efac3dd565683907e1a1a"
     },
     {
       "id": "drpy_14a601211a",
@@ -238,7 +238,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_14a601211a.json",
-      "sha256": "23efeb0f59884829a043d3472833b57fe937e37547ecf21879bea479f5d1e9ef"
+      "sha256": "ffc98b03d8821e8033ea4521545a21b84f1e47b1d24d1a0d302c3a9fce5aa5c6"
     },
     {
       "id": "drpy_219335021a",
@@ -255,7 +255,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_219335021a.json",
-      "sha256": "9ebd7aebfe2b31927efbb156e0ce2f35483a7cb9066a4865c7cd319c6aacda25"
+      "sha256": "2139a23239bf26506bc5a505d100366b6284030bff1b7ebf9fb71d8712e87748"
     },
     {
       "id": "drpy_23603e80fe",
@@ -272,7 +272,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_23603e80fe.json",
-      "sha256": "2507e2aae331f8b88eed2072aef26d281b980d193747c9a9cf8cbe57f84087c9"
+      "sha256": "876e2830c7cf3ed9b307b4b9d9c1fce19470273ebd016fe7ba7b365a6aa796da"
     },
     {
       "id": "drpy_2438ec2d72",
@@ -289,7 +289,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_2438ec2d72.json",
-      "sha256": "f35b43c29b6744ce560321645b62f3a6db36b4cc479e15ebc6fe84e0cde9f645"
+      "sha256": "3e575fa22b8ad098a8ae1c05611451dc063bf411a4bbf0fc9aa71afc3040c2f5"
     },
     {
       "id": "drpy_2d6729b76c",
@@ -306,7 +306,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_2d6729b76c.json",
-      "sha256": "9333768bf9938ea5523a077df906194508e52cd8cc482f7fc3d2cb670331e077"
+      "sha256": "75121b3e654f3a701bd05a7e83f94016d2ce5f635739beac59bb20925068cb56"
     },
     {
       "id": "drpy_30e08627eb",
@@ -323,7 +323,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_30e08627eb.json",
-      "sha256": "76846b8a2859d7d985108e4504d47c4347bb31863dd70f0b82b1aa6121f5b093"
+      "sha256": "a0b0b3d39155045d0d8fc855ee3ba803c5ba11a12ee81c868fcff8758269169b"
     },
     {
       "id": "drpy_32c8b343b8",
@@ -340,7 +340,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_32c8b343b8.json",
-      "sha256": "7b9d910724fa2f2f90da250d69bf6a40d109ae8230b50e20bd5bc84403416fa0"
+      "sha256": "e6fc5042e9ef414cee1560ed9b8262e8a7d68e2a40c4590e429fa899a35a902f"
     },
     {
       "id": "drpy_3946351919",
@@ -357,7 +357,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_3946351919.json",
-      "sha256": "86ff08db02ba091376651a2fd85b75323fe9515280914e6f38f91e6859eb0ed4"
+      "sha256": "c74af3f0e24c2efb8ae6f56a013271549dce55642612b1b5c8c74f097f8eb1cd"
     },
     {
       "id": "drpy_3bb6b3a6b3",
@@ -374,7 +374,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_3bb6b3a6b3.json",
-      "sha256": "4c459aeefd07dca38668cc2626665e566e1351add3097c06888da8315a3cd175"
+      "sha256": "d0a257616be5e3732a0325176db36c40cc87d0cdf09035955c81b55da51ab7c7"
     },
     {
       "id": "drpy_3be42e35c0",
@@ -391,7 +391,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_3be42e35c0.json",
-      "sha256": "ebf345b778816dc37c24975f125832d6b3cc23ebb4e7de42138d764ca05c1bc4"
+      "sha256": "5a03932a75e377fac3e905f0bd0d00699b1c45e91382df6a71b4d16846b72496"
     },
     {
       "id": "drpy_493468fd94",
@@ -408,7 +408,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_493468fd94.json",
-      "sha256": "a1ab78d1d04f14a0297ed4df4800f26662a56bfa35c6228b166fe757c160e2a6"
+      "sha256": "7aba0889306a697de067f298dacdad2fa2f72094117a923b3eaf3de55f33c343"
     },
     {
       "id": "drpy_4a2d735c22",
@@ -425,7 +425,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_4a2d735c22.json",
-      "sha256": "2c0780559ef9cfc14c36e91cd5c982806f784d50fe5792c52cc7c79d50f8d3c9"
+      "sha256": "22bf85a80c0c67907bab0b35c697cfefb54a9fb5d900eccb026617aae0ab0f56"
     },
     {
       "id": "drpy_4d38a6ef5b",
@@ -442,7 +442,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_4d38a6ef5b.json",
-      "sha256": "d02bf3792446f4c0b529069b76c232b42829bd64bbe78cff12f07e6489c0ddef"
+      "sha256": "b8d227d4c62b1d3af7dbdbfac3baea64a7085456a5cb8ab3a17a3e26ab5a743c"
     },
     {
       "id": "drpy_4ef36ea2ff",
@@ -459,7 +459,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_4ef36ea2ff.json",
-      "sha256": "38c18b1bb4f5b20699702286777c3bc20419be1d50ed1c5d5c8f6184da0b01ad"
+      "sha256": "9db8b12eaca2f00a990c0967a9752e19fc911d40c79491c15be442276187e174"
     },
     {
       "id": "drpy_537d0ca9c2",
@@ -476,7 +476,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_537d0ca9c2.json",
-      "sha256": "dc36af49e23ee3aba9e290578d9217735097771fcaebee5699cb4232146d252b"
+      "sha256": "cb94c3e2a8a204d763288e723ca8cfe3440c1cb64118dcb479706f6524880ca2"
     },
     {
       "id": "drpy_56469f467c",
@@ -493,7 +493,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_56469f467c.json",
-      "sha256": "892d003ee3297e11b761122341add45b52ac69193b898f800fed1ef070e83c43"
+      "sha256": "946136cff86a5faf53fef98277303e5f9f2710e8bb8aa46e09d23b358be0a4f2"
     },
     {
       "id": "drpy_56c099836f",
@@ -510,7 +510,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_56c099836f.json",
-      "sha256": "6dfe61e0172416155b1f04470cfb3e4b80ba06660fa8fe6910ac39505461500d"
+      "sha256": "91d9e5e220d87373a7f4f163ae3d5f0a48813a81d7f9d392bfb69ebffd710e33"
     },
     {
       "id": "drpy_5a6f9ea98f",
@@ -527,7 +527,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_5a6f9ea98f.json",
-      "sha256": "ed8cb94f708d6c07f8232a2dfb86dfb7247b1f0584e0f10e12e0bedc3af801e1"
+      "sha256": "394d7991519446566945c19018d5b94129e6e609fbc1bdbc1a6ccf673f0bec60"
     },
     {
       "id": "drpy_5c7b461a99",
@@ -544,7 +544,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_5c7b461a99.json",
-      "sha256": "ebe24066c4387ce259f88083e6c2ce687028f6acf26509a3ad57ebbd89f1605c"
+      "sha256": "e8581b323432f1610d97ddef795fb97da27aba879da43aaea719f4fad51565ae"
     },
     {
       "id": "drpy_5f8ce6fbc9",
@@ -561,7 +561,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_5f8ce6fbc9.json",
-      "sha256": "ed64ba573c94e053f56d88cdaf66f737ffc883b9aa4f250a60d6b68b2be8ea03"
+      "sha256": "b9e32e33bde1bd27dd7c1014b39ca256f144f0f5051ada970588e2756ef77daf"
     },
     {
       "id": "drpy_60a1c9010b",
@@ -578,7 +578,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_60a1c9010b.json",
-      "sha256": "6850996cddedfd180146f3ceaeb4f304efd6711ff78110bf4810c784a8b8bc79"
+      "sha256": "22b3d87604a828e996feb8ffddb442d6b55e6b6bad9d6c9e4c5b65617f674dfa"
     },
     {
       "id": "drpy_625b98392b",
@@ -595,7 +595,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_625b98392b.json",
-      "sha256": "4145def494d948bb4cd315ca0f478640adad49a9c1202fdead84b3b77c577868"
+      "sha256": "1f45f873a3be17c5678d4c539e2e07bce8d6c2b81d7e4a23715d9326a11662d3"
     },
     {
       "id": "drpy_62ddac22f2",
@@ -612,7 +612,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_62ddac22f2.json",
-      "sha256": "30b7ebad2f5187e3401d12dd7b3572c3a6c52f785b35fa060ebe822db4ae4d02"
+      "sha256": "ef07017f27fbea22a567a13d961b7fce7da54dd36c6e50a840d338bb85658377"
     },
     {
       "id": "drpy_6997419db2",
@@ -629,7 +629,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_6997419db2.json",
-      "sha256": "bb233f56fd22a9d73c71c412d0d2efcb05ba096d8e02d907ba670d3dbdf2ddb6"
+      "sha256": "7ae0e281dbc3a29bfab4e462bd63c55abdfccda0961033d1c422a7dbd9b2f9bc"
     },
     {
       "id": "drpy_6eadbf7817",
@@ -646,7 +646,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_6eadbf7817.json",
-      "sha256": "e0f88826cf196e0322b6c3fc375647f2fd0b80c052e0a9642143614b07ed34b6"
+      "sha256": "953863bf338c194e8939e4b6e2fbf4ea866991355761583a56a5619de713dbb8"
     },
     {
       "id": "drpy_74c8b7532f",
@@ -663,7 +663,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_74c8b7532f.json",
-      "sha256": "a63c995b4819262c91049795d1092567c40dd2371078ba3591a6c25253656f0d"
+      "sha256": "00aa441afa5e693370d636d9f59663402607dc2e79bda5c3a11e31b42993a79e"
     },
     {
       "id": "drpy_75543122b3",
@@ -680,7 +680,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_75543122b3.json",
-      "sha256": "eb2d30d5848219af79da108ece656a1c5346d521aa9176a8f9cacbb609625830"
+      "sha256": "1f58f22b3bd6345d9505cef3b98853f22247bc893b29887f047315b16db6aded"
     },
     {
       "id": "drpy_7c5b37d85e",
@@ -697,7 +697,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_7c5b37d85e.json",
-      "sha256": "fc122e261d2a8777051f7cffe243f52f75750e0bdd1517ba1c19b85536217e69"
+      "sha256": "93404cbf88d60da842dc0adad826a3c2b45c0c718d313b5e5dae8fcbe12a32b3"
     },
     {
       "id": "drpy_7da7339a97",
@@ -714,7 +714,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_7da7339a97.json",
-      "sha256": "1283b84013f84599b81cb13102702ac925b491d2b627c6847c40e0a240d79c03"
+      "sha256": "cee68bd8d89fcc5c933cd13cb8c0a12d48de67160d7a721f6a36c2c97c141821"
     },
     {
       "id": "drpy_7e69327821",
@@ -731,7 +731,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_7e69327821.json",
-      "sha256": "4cb16ecc1f0ff8d59e3d37fa33ab909016a842677fb0653b0266c7c733fb301a"
+      "sha256": "41190ba69d42928b279feb846dc25c6fa32728e7cbe27cf56b50e9998f363c8f"
     },
     {
       "id": "drpy_8346933d33",
@@ -748,7 +748,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_8346933d33.json",
-      "sha256": "8bfc5846f47e86c5412c7c9723aa33106c7b5820846be1203fe1acb1400e64c0"
+      "sha256": "7ef477b97a9cfe997911d785b310c74259526076c934e6ece1560eb5ef60d1b9"
     },
     {
       "id": "drpy_845b28e41a",
@@ -765,7 +765,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_845b28e41a.json",
-      "sha256": "55615bf8324080f376f243081d544cfb0d3586c1c67ea5e6215d4c30903242f2"
+      "sha256": "c7caa5a3bc7af701f63ce10dde822fc3eb8a5d81b51b2f3a03589a7536fc2a1f"
     },
     {
       "id": "drpy_84e129ad69",
@@ -782,7 +782,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_84e129ad69.json",
-      "sha256": "9e3498dfbed22e7a0d45d67db2d3e10aec58037080b330a5d82b728db9eca2d8"
+      "sha256": "be17049b9c07da9ddfbc0d370397d6f97de4249fd261658f868b1e2b7db9286e"
     },
     {
       "id": "drpy_8534a81994",
@@ -799,7 +799,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_8534a81994.json",
-      "sha256": "b688b967415d4f2a894ccf3bd11c64548ab28faf04f1043bc7535500df6c0bc2"
+      "sha256": "8a852fe4260ccf4c58a34cfc1260819de29572a70fe7ee81ab55835d0ead4075"
     },
     {
       "id": "drpy_865c4ae685",
@@ -816,7 +816,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_865c4ae685.json",
-      "sha256": "119e14eafadea598cb4b095653a0d20a9df43ea4e9653861dcdb93832ed9ba87"
+      "sha256": "642dacd06ce31c714de1bc372a1fb97c2087febd14f5b99d8a7ec7a0a7f2292e"
     },
     {
       "id": "drpy_8a91e9d02d",
@@ -833,7 +833,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_8a91e9d02d.json",
-      "sha256": "d46f89feaef11b5ae253ca20149d96c24bd3fe16709b2101689ce9ef8c8eb681"
+      "sha256": "6182ee665764af620394a5dbf76c7730261fd583c9e8f832adff718d3410f2a3"
     },
     {
       "id": "drpy_8a94d324e7",
@@ -850,7 +850,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_8a94d324e7.json",
-      "sha256": "63f384ec2d4bbd51645ef016500f6cc7e514b7edd3793b0543d508f389c6e64f"
+      "sha256": "ceeb3179bf9eb9175e429f7b70dd19481a57ecba61d98830d9eb64314d44a1cc"
     },
     {
       "id": "drpy_8b427de8e6",
@@ -867,7 +867,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_8b427de8e6.json",
-      "sha256": "5fda173e3b8d5f0f34d147dcdc9b7701cb3682a75358d92616a486fa126f6988"
+      "sha256": "962b624e5b30d0ddcd507730dbd62e1a86deeec2bee2ce4a1ab75ec167bf29b4"
     },
     {
       "id": "drpy_90be5dae92",
@@ -884,7 +884,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_90be5dae92.json",
-      "sha256": "58f50b963146a62ade9485ee86f98c96f5c6a240f87867b7d99c69d00e29afb5"
+      "sha256": "c694fe78597021e040796c72e4c605684fe8223173d027d93c366534f9241485"
     },
     {
       "id": "drpy_926a5faa91",
@@ -901,7 +901,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_926a5faa91.json",
-      "sha256": "e8de0d896ef05b5f8428b5abc6dca7715df5db66c7f0b65675303f05f521b421"
+      "sha256": "b231ab607e55523549f85397b8ae74bb8fe31be01d6abe89e641d07c3fd86ef7"
     },
     {
       "id": "drpy_946dd37dca",
@@ -918,7 +918,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_946dd37dca.json",
-      "sha256": "f873bb83b0c1aa164ef54126aca5b4232bac89c3fcba83f8f5e0e263b959b3e6"
+      "sha256": "643030da8914e26b62f42ca6a8ffe0064a33a1805413e5ea009f26fdbd7484a4"
     },
     {
       "id": "drpy_95a3758836",
@@ -935,7 +935,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_95a3758836.json",
-      "sha256": "34914131f235b44432a96673385199a8d6b299afcfa8f6a3314beca11afc2af8"
+      "sha256": "0d80a8fd7f9ed958e5359fc16293a8a7bf199cdb58762e6f2541e03032765521"
     },
     {
       "id": "drpy_9bbdc8aedb",
@@ -952,7 +952,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_9bbdc8aedb.json",
-      "sha256": "81152d9f8ab2891c92fdcde1c13558b873d98599ffe8e36ae67822f82e90b394"
+      "sha256": "26c8f8c624cf4294d6e3930a332806ca2772b2aa09684157fe634de01d449cc5"
     },
     {
       "id": "drpy_9ecd40a3c4",
@@ -969,7 +969,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_9ecd40a3c4.json",
-      "sha256": "6e0bf3cdc6f4fa489694f352003fd35e348df5d0d3417fafff860debc5187cda"
+      "sha256": "9e753d120eeda6e5c1c6ed0c7d7fddf59a774176fc03447fd4bb8681413ffeb9"
     },
     {
       "id": "drpy_9ef5d19c41",
@@ -986,7 +986,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_9ef5d19c41.json",
-      "sha256": "a364f852b920fdbb0203a1d189238faf18f61f88259184c22b089d71253ac3cb"
+      "sha256": "3189ab34939f290c63766092c243b235a2a2752a8fc5da76a04b6021a3d9863a"
     },
     {
       "id": "drpy_a04e6ffd7a",
@@ -1003,7 +1003,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_a04e6ffd7a.json",
-      "sha256": "644c3ff498accbdeca42ef8abe2f4cf52f7fb60ed1ca3ba17bc651347b6ee941"
+      "sha256": "1fb8c04695905a1a2718aa665922c4fe4f5770025de58894d586eff3c0919c16"
     },
     {
       "id": "drpy_a31d64d223",
@@ -1020,7 +1020,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_a31d64d223.json",
-      "sha256": "0ff882d2f6db4b20005044c8a8719caab5e0481a69960af7c09835fb0939dc70"
+      "sha256": "f851e43115af27bc52ae82e11b4cbe142ded4cb621e78060942f895cf87152b9"
     },
     {
       "id": "drpy_a33438a1ee",
@@ -1037,7 +1037,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_a33438a1ee.json",
-      "sha256": "6109d909dfb10a6f2994aa12cf063c13d0ad4dcb8aaad746a62e3894c36c3fd5"
+      "sha256": "30db1a0b22fcb2a6676fb4576781621c6e56f31d02d2f4b5f45c5f979993f87d"
     },
     {
       "id": "drpy_adf30ca80f",
@@ -1054,7 +1054,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_adf30ca80f.json",
-      "sha256": "ac1748f2d14fd292a80297e5efaa5d66402c1651bc64b20a8e581579d413a378"
+      "sha256": "8749f0fe46f251431b041becc202feac1a250d26724b7846c00d79589eadfaf6"
     },
     {
       "id": "drpy_ae0ac6f162",
@@ -1071,7 +1071,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_ae0ac6f162.json",
-      "sha256": "5dca6f8b14ecc821b212966a1adbe4c3fdfb6c2ed8925ab4b5a611ed5c51fad3"
+      "sha256": "1fd3733ca179b483fe52bc21dc880569425f1069fe1f68ffaed54526833c1efa"
     },
     {
       "id": "drpy_b07e63dcaf",
@@ -1088,7 +1088,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_b07e63dcaf.json",
-      "sha256": "8bec56c4a4a1a43c25cedad8898d974a8fa8746a106c1803d5867e5ab8caffc0"
+      "sha256": "760538e32fa6bebf30e6c3666950f45408d4e25f6aedca7bf46530ce608ea9c9"
     },
     {
       "id": "drpy_b1714105b0",
@@ -1105,7 +1105,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_b1714105b0.json",
-      "sha256": "bfbeaa68b1fbd423341ccfa4ba27505403f30a4ecf0fbcea994aadfa633faa6f"
+      "sha256": "56bac3c8b899344f6e04e3c8fa689713b974f321372bb0b90143eed9301dc795"
     },
     {
       "id": "drpy_be1caa34af",
@@ -1122,7 +1122,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_be1caa34af.json",
-      "sha256": "56ca6e680d524af75ed72b783a3059f0ef26f654461f750a3c368a6b24b535d8"
+      "sha256": "0c3205ce5f17e04c53eadbf754373871f46d9dd4100a8cdb21519830d5e5a8f5"
     },
     {
       "id": "drpy_bf2a4cfaa9",
@@ -1139,7 +1139,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_bf2a4cfaa9.json",
-      "sha256": "5f5137693ddc9c815d6c4b56b6dd85735a66f82e15e3f571f6bccdab26c0e7f9"
+      "sha256": "100496452c3b513386e2ed6276ad97e05a65b6b6f7e4289332b3f9837eb9ec3b"
     },
     {
       "id": "drpy_bfb55861c3",
@@ -1156,7 +1156,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_bfb55861c3.json",
-      "sha256": "0640109bb1ca573c4892f9b7ef0aa3f2defe1af74dc8384296d4823618d8e90f"
+      "sha256": "bb2bedac8c8fbce6ef5e95b4d612711037352f7c27e226ad9cf1abbd15e26911"
     },
     {
       "id": "drpy_c54ce740fe",
@@ -1173,7 +1173,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_c54ce740fe.json",
-      "sha256": "c7b87e4532e541518f04adf82f2860b3dcf2a73ca0b91f4a5b5f89919379355c"
+      "sha256": "58976dc3cafcb74b4b0631c832dfc8edafa1c5b49b87145609cb1831491941cd"
     },
     {
       "id": "drpy_c6b76bb984",
@@ -1190,7 +1190,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_c6b76bb984.json",
-      "sha256": "f9d22db64c094a58c4a9e99444c61972e74d96f0753fa777c0548c652daabad7"
+      "sha256": "a277e9f19f51b6ee5f7d33757cb17611fab4c679ae858a84884f2cc08c526869"
     },
     {
       "id": "drpy_cac90886ed",
@@ -1207,7 +1207,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_cac90886ed.json",
-      "sha256": "da24e53330b9ea48855a4db6857b8ad7ce33bdecd057951f8577e2f95a9cb4e7"
+      "sha256": "ffd322f639381ebdb96b61d88785175a5588fd3177c21290849774a5b58595cc"
     },
     {
       "id": "drpy_cb41cff8b1",
@@ -1224,7 +1224,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_cb41cff8b1.json",
-      "sha256": "51404b462092a0c3b387505f31621b6aa6f19bff096b112895841b64888238ca"
+      "sha256": "fac750741004336cec793d8bbf5fe238506bfa6a6cb2057562c5bd185c9550d1"
     },
     {
       "id": "drpy_cd7e1a7965",
@@ -1241,7 +1241,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_cd7e1a7965.json",
-      "sha256": "03f4957b28728840245732864125b74db704717a2b9970edfc3ac201899f7947"
+      "sha256": "438d0c0b86a8b3f10da06677703e15e96d1efe617c60547a20aca15e3a734f89"
     },
     {
       "id": "drpy_ce6f61624f",
@@ -1258,7 +1258,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_ce6f61624f.json",
-      "sha256": "760ab421875abb9bbf796821b139f611f52fa0310cf39c758428f50d0a30bb21"
+      "sha256": "7d25ca230aaf55e382f2c14f88e18d4fb824c62c0ff08eda0e6d470be2ee0276"
     },
     {
       "id": "drpy_d3eee6cf08",
@@ -1275,7 +1275,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_d3eee6cf08.json",
-      "sha256": "5556476109e21da7b9b45eadcb8ca151515571874bd1ad1d9b9ec29a84d23206"
+      "sha256": "3da083b7a6dcff0c5189d74781b5c34818d3be6287cabe0b20cadfc1a8aeb0b3"
     },
     {
       "id": "drpy_d742a91219",
@@ -1292,7 +1292,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_d742a91219.json",
-      "sha256": "cb84e92728f8df9c0c455d4306174f14cf6b3fd8773effed718d738102a92ab6"
+      "sha256": "90212dc032f6a5883445c8b85956be91cc653c7e6a3cd2f9fe2264f1add73aea"
     },
     {
       "id": "drpy_de3cc91688",
@@ -1309,7 +1309,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_de3cc91688.json",
-      "sha256": "230e7e2509a53d7ad9f394bd1c5081264326ff3c9fff368b86040fcb258540f3"
+      "sha256": "1e37ee0c7a9364ceea749417ff427692ba6379042b46ee8f156a9ad54fbf7f5b"
     },
     {
       "id": "drpy_df87951491",
@@ -1326,7 +1326,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_df87951491.json",
-      "sha256": "3167e4be553c6eada90763ac50eb5bd7e175fd3e38771abae9ac80244443ed76"
+      "sha256": "50f21f83aaf59558742de6600ca4f473a09d42c9012e87b09af880aafc52426e"
     },
     {
       "id": "drpy_e20c87f5d9",
@@ -1343,7 +1343,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_e20c87f5d9.json",
-      "sha256": "e39f0678f8309d1cbff28ab06e16a90a305bc1d8798f62a2049eb09cb96ca8e3"
+      "sha256": "99ee9a40cca1f545db33bb14d7b71c12a6c74921a7871dc21a55e202bc7c7565"
     },
     {
       "id": "drpy_e6a194f442",
@@ -1360,7 +1360,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_e6a194f442.json",
-      "sha256": "1effb019245b78e131054af6222969538aa945bd76359279f3bc7cdf4583fa6a"
+      "sha256": "ffdc698d07125f4c554140b3d9ba4eecba7bd838008f9653fb83d4fc152661fe"
     },
     {
       "id": "drpy_e8265d6637",
@@ -1377,7 +1377,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_e8265d6637.json",
-      "sha256": "1a68364ec1b1ac642f054ebd1c19806e9b69486e1be904a1534d70622f77d4e1"
+      "sha256": "3b91dc4618b802e1fd834a24c82ebf1b2a7af1118d8024479f3410b0fe38c605"
     },
     {
       "id": "drpy_e8562e7126",
@@ -1394,7 +1394,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_e8562e7126.json",
-      "sha256": "dbc21a204aaa38ead68b4b349a296b70ab506d613489bd0fdc1684bb02c861bb"
+      "sha256": "47e0eb6737e361f60da78cc6386fbda555a7e3a9b824a4cc0a6778e4f8d6c032"
     },
     {
       "id": "drpy_eb0c86a58a",
@@ -1411,7 +1411,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_eb0c86a58a.json",
-      "sha256": "d99770ed2437eef8744d11a7dff1493018a633ef82d789b7ea7c9676182b3653"
+      "sha256": "2142cc842dc3b9e3c31f7690590f47fd3a061bca36fd9bb6713cd3e9f3b474b8"
     },
     {
       "id": "drpy_ed661e9dfd",
@@ -1428,7 +1428,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_ed661e9dfd.json",
-      "sha256": "72e0f6c2e902c2ff8c56c251d58190a37e2fd69498b38c06d3cf71fc8b3a9d36"
+      "sha256": "d131e0c7763ebd8440212b8f7ef156b639b0ac9f8c7febceb39aea9a74864600"
     },
     {
       "id": "drpy_edd14831cc",
@@ -1445,7 +1445,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_edd14831cc.json",
-      "sha256": "cb160f78822f43eb9e9f59dda8ff9f0c9566f9b6a34aa15a28d0e01cde983c7e"
+      "sha256": "ef24972eb904dbd0351f0103b5a64e16580132a494c12660c8008d652c0f4b1b"
     },
     {
       "id": "drpy_f022f22a4e",
@@ -1462,7 +1462,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_f022f22a4e.json",
-      "sha256": "10f4077a7b1f0ee8533ba2f24f60c915e1e6537537da1dcdd6c7ce57c0e5d4fd"
+      "sha256": "05b9c289bf001418508c3e0cc22cf6dc7651b9deb6448aa8bb52ca404fee31ce"
     },
     {
       "id": "drpy_f2d0bce7fd",
@@ -1479,7 +1479,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_f2d0bce7fd.json",
-      "sha256": "32bbd64a8b17c70fddb2c3da59ff2002eb01e5174dd3ea2f6561184cd7877529"
+      "sha256": "eddbb9024eba3acfcbef6b3527b2a4c22a55d04a059b1807a75598c35cb577d6"
     },
     {
       "id": "drpy_f648b791c1",
@@ -1496,7 +1496,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_f648b791c1.json",
-      "sha256": "d1a9bcf531cf2dff7377cfe2d53e3d65e3c4e9ffe4534917e8aef73a70f88b9d"
+      "sha256": "823bb4c09209b6cf1b2e541283266c8f94e701b07e2db66cd70ba49f7047bc7a"
     },
     {
       "id": "drpy_f727d8ba42",
@@ -1513,7 +1513,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_f727d8ba42.json",
-      "sha256": "eb9034731210a8d067b5dd2718dc10f196c618da482dd0105a556a1ad546dead"
+      "sha256": "69b272230daf2e50415e4944549e2182bd7dc72ea858b62d39fd09cd1dd5e6ee"
     },
     {
       "id": "drpy_f85b66afbb",
@@ -1530,7 +1530,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_f85b66afbb.json",
-      "sha256": "23e374a595f251d3ea34108489f9af94f06ec01da5a97a07977cd1e87f49f1ac"
+      "sha256": "925d7d8514dc9456bae391a25f571437fcff7a1c00af7549913c80680d1bf82f"
     },
     {
       "id": "drpy_f87dd59c69",
@@ -1547,7 +1547,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_f87dd59c69.json",
-      "sha256": "8c4f608e445882be796533fd735c43372f9f3190ba382f95a80cd297f12dab86"
+      "sha256": "423370409c3b986ebc02de21bfbf627cc60c1d66e31de92b474caca60e0afa46"
     },
     {
       "id": "drpy_fff520298e",
@@ -1564,7 +1564,7 @@
       "author": "gaotianliuyun/gao",
       "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
       "file": "plugins/drpy_fff520298e.json",
-      "sha256": "e887e0d28bf8fb4bf4a81d99184161b13ffcf82343a1faf01cedf81dff546454"
+      "sha256": "a582eedb026023ad4578cc4412dfa023cb8245dd59b69f93cf799cc988e32b3c"
     }
   ]
 }
