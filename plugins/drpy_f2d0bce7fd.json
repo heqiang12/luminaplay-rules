@@ -1,0 +1,24 @@
+{
+  "id": "drpy_f2d0bce7fd",
+  "name": "中國人",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "gaotianliuyun/gao",
+  "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+  "baseUrl": "https://chinaqtv.co",
+  "priority": 155,
+  "playHeaders": {
+    "Referer": "https://chinaqtv.co/"
+  },
+  "config": {
+    "jsMode": "drpy",
+    "script": "var rule={\n            title: '中國人',\n            host: 'https://chinaqtv.co',\n            url:'/vodtype/fyclass.html',\n          //https://chinaqtv.co/vodsearch/.html?wd=4\n            searchUrl: '/vodsearch/.html?wd=**',    \n            searchable: 2,//是否启用全局搜索,\n            quickSearch: 0,//是否启用快速搜索,\n            filterable: 0,//是否启用分类筛选,\n            headers:{'User-Agent':'MOBILE_UA'},\n            class_parse: '.header&&ul&&li;a&&Text;a&&href;/(\\\\d+).html',\n            play_parse: true,\n            lazy: '',\n            limit: 6,  \n          推荐: 'body&&.content;div.drama;*;*;*;*',\n          double:true,\n          一级: '.content&&div.drama;.title&&Text;.imgcover&&style;p&&Text;a&&href',\n          二级: {\n                \"title\": \".title&&Text\",\n                \"content\": \"pre&&Text\",\n                \"tabs\": \".items&&b\",//解析源\n                \"lists\": \"body&&.items:eq(#id) li\"\n            },\n }"
+  }
+}

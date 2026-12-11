@@ -1,0 +1,24 @@
+{
+  "id": "drpy_f87dd59c69",
+  "name": "星辰",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "gaotianliuyun/gao",
+  "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+  "baseUrl": "http://www.40yb.com",
+  "priority": 183,
+  "playHeaders": {
+    "Referer": "http://www.40yb.com/"
+  },
+  "config": {
+    "jsMode": "drpy",
+    "script": "muban.首图2.二级.desc = '.data:eq(0)&&Text;;;.data--span:eq(2)&&Text;.data--span:eq(1)&&Text';\nmuban.首图2.二级.tabs = '.stui-pannel__head h3';\nvar rule = {\n    title:'星辰',\n    模板:'首图2',\n    host:'http://www.40yb.com',\n    // url:'/fyclass/indexfypage.html[/fyclass/index.html]',\n    url:'/fyfilter/indexfypage.html[/fyfilter/index.html]',\n    filterable:1,//是否启用分类筛选,\n    filter_url:'{{fl.cateId}}',\n    filter:{\n        \"dianying\":[{\"key\":\"cateId\",\"name\":\"分类\",\"value\":[{\"n\":\"全部\",\"v\":\"dianying\"},{\"n\":\"动作片\",\"v\":\"dongzuopian\"},{\"n\":\"爱情片\",\"v\":\"aiqingpian\"},{\"n\":\"科幻片\",\"v\":\"kehuanpian\"},{\"n\":\"恐怖片\",\"v\":\"kongbupian\"},{\"n\":\"喜剧片\",\"v\":\"xijupian\"},{\"n\":\"剧情片\",\"v\":\"juqingpian\"}]}],\n        \"dianshiju\":[{\"key\":\"cateId\",\"name\":\"分类\",\"value\":[{\"n\":\"全部\",\"v\":\"dianshiju\"},{\"n\":\"国产剧\",\"v\":\"guochanju\"},{\"n\":\"港台剧\",\"v\":\"tangtaiju\"},{\"n\":\"欧美剧\",\"v\":\"oumeiju\"},{\"n\":\"日韩剧\",\"v\":\"rihanju\"}]}]\n    },\n    filter_def:{\n        dianying:{cateId:'dianying'},\n        dianshiju:{cateId:'dianshiju'},\n        zongyi:{cateId:'zongyi'},\n        dongman:{cateId:'dongman'}\n    },\n    // searchUrl:'/search.php?page=fypage&searchword=**&searchtype=',\n    searchUrl:'/search.php#searchword=**;post',\n    class_parse:'.stui-header__menu li:gt(0):lt(7);a&&Text;a&&href;.*/(.*?)/.*html',\n}"
+  }
+}

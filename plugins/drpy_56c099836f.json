@@ -1,0 +1,24 @@
+{
+  "id": "drpy_56c099836f",
+  "name": "人人影视[搜]",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "gaotianliuyun/gao",
+  "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+  "baseUrl": "https://yyets.click",
+  "priority": 157,
+  "playHeaders": {
+    "Referer": "https://yyets.click/"
+  },
+  "config": {
+    "jsMode": "drpy",
+    "script": "var rule = {\n\ttitle:'人人影视[搜]',\n\thost:'https://yyets.click',\n\thomeUrl:'/',\n\turl:'*',\n\tfilter_url:'{{fl.class}}',\n\tfilter:{\n\t},\n\tsearchUrl: '*',\n\tsearchable:2,\n\tquickSearch:0,\n\tfilterable:0,\n\theaders:{\n\t\t'User-Agent': PC_UA,\n\t\t'Accept': '*/*',\n\t\t'Referer': 'https://yyets.click/',\n         \t'Cookie':'http://127.0.0.1:9978/file:///tvbox/JS/lib/yyets.txt',\n\t},\n\ttimeout:5000,\n\tclass_name:'',\n\tclass_url:'',\n\tplay_parse:true,\n\tplay_json:[{\n\t\tre:'*',\n\t\tjson:{\n\t\t\tparse:0,\n\t\t\tjx:0\n\t\t}\n\t}],\n\tlazy:'',\n\tlimit:6,\n\t推荐:'',\n\t一级:'',\n\t二级:`js:\nVOD.vod_play_from = \"雲盤\";\nVOD.vod_remarks = detailUrl;\nVOD.vod_actor = \"沒有二級，只有一級鏈接直接推送播放\";\nVOD.vod_content = MY_URL;\nVOD.vod_play_url = \"雲盤$\" + detailUrl;\n`,\n\t搜索:`js:\npdfh=jsp.pdfh;pdfa=jsp.pdfa;pd=jsp.pd;\nif (rule_fetch_params.headers.Cookie.startsWith(\"http\")){\n\trule_fetch_params.headers.Cookie=fetch(rule_fetch_params.headers.Cookie);\n\tlet cookie = rule_fetch_params.headers.Cookie;\n\tsetItem(RULE_CK, cookie);\n};\nlog('yyets search cookie>>>>>>>>>>>>>>>' + rule_fetch_params.headers.Cookie);\nlet _fetch_params = JSON.parse(JSON.stringify(rule_fetch_params));\n_fetch_params.headers.Referer = 'http://yyets.click/search?keyword=' + encodeURIComponent(KEY) + '&type=default';\nlog('yyets search params>>>>>>>>>>>>>>>' + JSON.stringify(_fetch_params));\nlet new_html=request(rule.homeUrl + 'api/resource?keyword=' + encodeURIComponent(KEY) + '&type=default', _fetch_params);\n//log(\"yyets search result>>>>>>>>>>>>>>>\" + new_html);\nlet json=JSON.parse(new_html);\nlet d=[];\nfor(const it in json.comment){\n\tif (json.comment.hasOwnProperty(it)){\n\t\tlog(\"yyets search it>>>>>>>>>>>>>>>\" + JSON.stringify(json.comment[it]));\n\t\tif (/(www.aliyundrive.com|pan.quark.cn|www.alipan.com)/.test(json.comment[it].comment)){\n\t\t\tlet its = json.comment[it].comment.split(\"\\\\n\");\n\t\t\tlet i=0;\n\t\t\twhile(i<its.length){\n\t\t\t\tlet title=its[i].trim().replaceAll(/\\\\s+/g,\" \");\n\t\t\t\tif (title.length==0){\n\t\t\t\t\ti++;\n\t\t\t\t\tcontinue;\n\t\t\t\t}\n\t\t\t\tlet urls=[];\n\t\t\t\tlog(\"yyets search title>>>>>>>>>>>>>>>\" + title);\n\t\t\t\twhile(++i<its.length){\n\t\t\t\t\tlog(\"yyets search url>>>>>>>>>>>>>>>\" + its[i]);\n\t\t\t\t\tlet burl = its[i].trim().split(\" \")[0];\n\t\t\t\t\tif (burl.length==0){\n\t\t\t\t\t\tcontinue;\n\t\t\t\t\t}\n\t\t\t\t\tif (burl.includes(\"https://\")){\n\t\t\t\t\t\turls.push(\"https:\"+burl.split(\"https:\")[1]);\n\t\t\t\t\t}else{\n\t\t\t\t\t\tbreak;\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\tif (urls.length>0){\n\t\t\t\t\tlog(\"yyets search title,urls>>>>>>>>>>>>>>>\" + title + \",[\" + JSON.stringify(urls) + \"]\");\n\t\t\t\t\tif (title.includes(KEY)){\n\t\t\t\t\t\turls.forEach(function (url) {\n\t\t\t\t\t\t\td.push({\n\t\t\t\t\t\t\t\ttitle:title,\n\t\t\t\t\t\t\t\timg:'',\n\t\t\t\t\t\t\t\tcontent:json.comment[it].comment,\n\t\t\t\t\t\t\t\tdesc:json.comment[it].date,\n\t\t\t\t\t\t\t\turl:'push://'+url\n\t\t\t\t\t\t\t\t});\n\t\t\t\t\t\t});\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n}\nsetResult(d);\n`,\n}\n"
+  }
+}

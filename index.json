@@ -1,0 +1,1570 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-11T02:59:53Z",
+  "plugins": [
+    {
+      "id": "cms_10ee9009c3",
+      "name": "iKun资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_10ee9009c3.json",
+      "sha256": "dbfbccd64546ced1926a70f2d093b95bc6b672113e986877fc6ccbe1f1c86f72"
+    },
+    {
+      "id": "cms_2d16563dc7",
+      "name": "最大资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_2d16563dc7.json",
+      "sha256": "810912dfd7287af228a28fb2048dcd50b52c9957b21c30e3e8685bd565b35b53"
+    },
+    {
+      "id": "cms_58d50e4cfc",
+      "name": "优质资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_58d50e4cfc.json",
+      "sha256": "8cb7a00d0dda48e352229aeeb4a821b04e799069897450056eb6aac8879a1f01"
+    },
+    {
+      "id": "cms_696d3e1521",
+      "name": "如意资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_696d3e1521.json",
+      "sha256": "1c66b126bdf9fd5519299ed91ff56375c45b86407bf024b3a666df8ca717b505"
+    },
+    {
+      "id": "cms_7d6472ada2",
+      "name": "最大点播",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_7d6472ada2.json",
+      "sha256": "48ad53e66dde28e89d1848d73bccf52f91457df2b44950b92377165b3c0a7a04"
+    },
+    {
+      "id": "cms_84e8ae98e2",
+      "name": "360资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_84e8ae98e2.json",
+      "sha256": "79d256a299a66a9920933c3aecd1b80aa4d72259061231df45c5f696ee5b0fd6"
+    },
+    {
+      "id": "cms_8e529b2089",
+      "name": "暴风资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_8e529b2089.json",
+      "sha256": "2ff62f85521e2b42db4af269cea33ed6b6d293bed1d365f2d9e501a0cb8356b7"
+    },
+    {
+      "id": "cms_b7990671ab",
+      "name": "魔都动漫",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_b7990671ab.json",
+      "sha256": "20f99b44fa23da05c9fbfca12bc7a664c5f543ac7f10454779848cd13ae80bea"
+    },
+    {
+      "id": "cms_d6abf09efc",
+      "name": "猫眼资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "cms_json",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "community",
+      "description": "标准苹果CMS JSON 采集源",
+      "file": "plugins/cms_d6abf09efc.json",
+      "sha256": "b4fa408b006e649cd9e8241b5f9984dafdee1defb6f16058d5be7851302a9709"
+    },
+    {
+      "id": "drpy_02005436ef",
+      "name": "在线之家",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_02005436ef.json",
+      "sha256": "1125cfaf19de138244e2474184c269792f64d925e5c90e3201369fc116c23bf1"
+    },
+    {
+      "id": "drpy_037c7cae48",
+      "name": "JRKAN直播",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_037c7cae48.json",
+      "sha256": "94b1334c41cbf528013293fd810c4d15e52b2a5a5236c9962d077b8905dce49b"
+    },
+    {
+      "id": "drpy_0d6395f078",
+      "name": "meow.tg[搜]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_0d6395f078.json",
+      "sha256": "6132519a9c2ec10f70a02acc8768a8988cdf427575ecf42471e459ef23e553a2"
+    },
+    {
+      "id": "drpy_1317b89bb6",
+      "name": "独播库[飞]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_1317b89bb6.json",
+      "sha256": "b3748e5f8985c506cabd4ce33de96c6599524097c682072f9117513f179972d8"
+    },
+    {
+      "id": "drpy_14a601211a",
+      "name": "乐鱼影视",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_14a601211a.json",
+      "sha256": "23efeb0f59884829a043d3472833b57fe937e37547ecf21879bea479f5d1e9ef"
+    },
+    {
+      "id": "drpy_219335021a",
+      "name": "4KHDR[磁]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_219335021a.json",
+      "sha256": "9ebd7aebfe2b31927efbb156e0ce2f35483a7cb9066a4865c7cd319c6aacda25"
+    },
+    {
+      "id": "drpy_23603e80fe",
+      "name": "南瓜影视",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_23603e80fe.json",
+      "sha256": "2507e2aae331f8b88eed2072aef26d281b980d193747c9a9cf8cbe57f84087c9"
+    },
+    {
+      "id": "drpy_2438ec2d72",
+      "name": "曲奇动漫",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_2438ec2d72.json",
+      "sha256": "f35b43c29b6744ce560321645b62f3a6db36b4cc479e15ebc6fe84e0cde9f645"
+    },
+    {
+      "id": "drpy_2d6729b76c",
+      "name": "爱看机器人",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_2d6729b76c.json",
+      "sha256": "9333768bf9938ea5523a077df906194508e52cd8cc482f7fc3d2cb670331e077"
+    },
+    {
+      "id": "drpy_30e08627eb",
+      "name": "欧乐影院[飞]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_30e08627eb.json",
+      "sha256": "76846b8a2859d7d985108e4504d47c4347bb31863dd70f0b82b1aa6121f5b093"
+    },
+    {
+      "id": "drpy_32c8b343b8",
+      "name": "COKEMV[V2]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_32c8b343b8.json",
+      "sha256": "7b9d910724fa2f2f90da250d69bf6a40d109ae8230b50e20bd5bc84403416fa0"
+    },
+    {
+      "id": "drpy_3946351919",
+      "name": "干饭影视",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_3946351919.json",
+      "sha256": "86ff08db02ba091376651a2fd85b75323fe9515280914e6f38f91e6859eb0ed4"
+    },
+    {
+      "id": "drpy_3bb6b3a6b3",
+      "name": "ddys",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_3bb6b3a6b3.json",
+      "sha256": "4c459aeefd07dca38668cc2626665e566e1351add3097c06888da8315a3cd175"
+    },
+    {
+      "id": "drpy_3be42e35c0",
+      "name": "爱壹帆[飞]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_3be42e35c0.json",
+      "sha256": "ebf345b778816dc37c24975f125832d6b3cc23ebb4e7de42138d764ca05c1bc4"
+    },
+    {
+      "id": "drpy_493468fd94",
+      "name": "路漫漫",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_493468fd94.json",
+      "sha256": "a1ab78d1d04f14a0297ed4df4800f26662a56bfa35c6228b166fe757c160e2a6"
+    },
+    {
+      "id": "drpy_4a2d735c22",
+      "name": "cokemv",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_4a2d735c22.json",
+      "sha256": "2c0780559ef9cfc14c36e91cd5c982806f784d50fe5792c52cc7c79d50f8d3c9"
+    },
+    {
+      "id": "drpy_4d38a6ef5b",
+      "name": "好趣网",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_4d38a6ef5b.json",
+      "sha256": "d02bf3792446f4c0b529069b76c232b42829bd64bbe78cff12f07e6489c0ddef"
+    },
+    {
+      "id": "drpy_4ef36ea2ff",
+      "name": "快看",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_4ef36ea2ff.json",
+      "sha256": "38c18b1bb4f5b20699702286777c3bc20419be1d50ed1c5d5c8f6184da0b01ad"
+    },
+    {
+      "id": "drpy_537d0ca9c2",
+      "name": "drpy",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_537d0ca9c2.json",
+      "sha256": "dc36af49e23ee3aba9e290578d9217735097771fcaebee5699cb4232146d252b"
+    },
+    {
+      "id": "drpy_56469f467c",
+      "name": "奈飞中文",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_56469f467c.json",
+      "sha256": "892d003ee3297e11b761122341add45b52ac69193b898f800fed1ef070e83c43"
+    },
+    {
+      "id": "drpy_56c099836f",
+      "name": "人人影视[搜]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_56c099836f.json",
+      "sha256": "6dfe61e0172416155b1f04470cfb3e4b80ba06660fa8fe6910ac39505461500d"
+    },
+    {
+      "id": "drpy_5a6f9ea98f",
+      "name": "两个BT",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_5a6f9ea98f.json",
+      "sha256": "ed8cb94f708d6c07f8232a2dfb86dfb7247b1f0584e0f10e12e0bedc3af801e1"
+    },
+    {
+      "id": "drpy_5c7b461a99",
+      "name": "voflix",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_5c7b461a99.json",
+      "sha256": "ebe24066c4387ce259f88083e6c2ce687028f6acf26509a3ad57ebbd89f1605c"
+    },
+    {
+      "id": "drpy_5f8ce6fbc9",
+      "name": "影视工场",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_5f8ce6fbc9.json",
+      "sha256": "ed64ba573c94e053f56d88cdaf66f737ffc883b9aa4f250a60d6b68b2be8ea03"
+    },
+    {
+      "id": "drpy_60a1c9010b",
+      "name": "免费看",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_60a1c9010b.json",
+      "sha256": "6850996cddedfd180146f3ceaeb4f304efd6711ff78110bf4810c784a8b8bc79"
+    },
+    {
+      "id": "drpy_625b98392b",
+      "name": "团长资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_625b98392b.json",
+      "sha256": "4145def494d948bb4cd315ca0f478640adad49a9c1202fdead84b3b77c577868"
+    },
+    {
+      "id": "drpy_62ddac22f2",
+      "name": "美剧网",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_62ddac22f2.json",
+      "sha256": "30b7ebad2f5187e3401d12dd7b3572c3a6c52f785b35fa060ebe822db4ae4d02"
+    },
+    {
+      "id": "drpy_6997419db2",
+      "name": "腾云驾雾",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_6997419db2.json",
+      "sha256": "bb233f56fd22a9d73c71c412d0d2efcb05ba096d8e02d907ba670d3dbdf2ddb6"
+    },
+    {
+      "id": "drpy_6eadbf7817",
+      "name": "异世界动漫",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_6eadbf7817.json",
+      "sha256": "e0f88826cf196e0322b6c3fc375647f2fd0b80c052e0a9642143614b07ed34b6"
+    },
+    {
+      "id": "drpy_74c8b7532f",
+      "name": "爱弹幕",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_74c8b7532f.json",
+      "sha256": "a63c995b4819262c91049795d1092567c40dd2371078ba3591a6c25253656f0d"
+    },
+    {
+      "id": "drpy_75543122b3",
+      "name": "飞兔影视",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_75543122b3.json",
+      "sha256": "eb2d30d5848219af79da108ece656a1c5346d521aa9176a8f9cacbb609625830"
+    },
+    {
+      "id": "drpy_7c5b37d85e",
+      "name": "看韩剧",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_7c5b37d85e.json",
+      "sha256": "fc122e261d2a8777051f7cffe243f52f75750e0bdd1517ba1c19b85536217e69"
+    },
+    {
+      "id": "drpy_7da7339a97",
+      "name": "LIBVIO",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_7da7339a97.json",
+      "sha256": "1283b84013f84599b81cb13102702ac925b491d2b627c6847c40e0a240d79c03"
+    },
+    {
+      "id": "drpy_7e69327821",
+      "name": "6V新版[磁]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_7e69327821.json",
+      "sha256": "4cb16ecc1f0ff8d59e3d37fa33ab909016a842677fb0653b0266c7c733fb301a"
+    },
+    {
+      "id": "drpy_8346933d33",
+      "name": "电影港[磁]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_8346933d33.json",
+      "sha256": "8bfc5846f47e86c5412c7c9723aa33106c7b5820846be1203fe1acb1400e64c0"
+    },
+    {
+      "id": "drpy_845b28e41a",
+      "name": "华乐影院",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_845b28e41a.json",
+      "sha256": "55615bf8324080f376f243081d544cfb0d3586c1c67ea5e6215d4c30903242f2"
+    },
+    {
+      "id": "drpy_84e129ad69",
+      "name": "素白白",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_84e129ad69.json",
+      "sha256": "9e3498dfbed22e7a0d45d67db2d3e10aec58037080b330a5d82b728db9eca2d8"
+    },
+    {
+      "id": "drpy_8534a81994",
+      "name": "哔哩影视",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_8534a81994.json",
+      "sha256": "b688b967415d4f2a894ccf3bd11c64548ab28faf04f1043bc7535500df6c0bc2"
+    },
+    {
+      "id": "drpy_865c4ae685",
+      "name": "蜻蜓FM",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_865c4ae685.json",
+      "sha256": "119e14eafadea598cb4b095653a0d20a9df43ea4e9653861dcdb93832ed9ba87"
+    },
+    {
+      "id": "drpy_8a91e9d02d",
+      "name": "新版6V[磁]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_8a91e9d02d.json",
+      "sha256": "d46f89feaef11b5ae253ca20149d96c24bd3fe16709b2101689ce9ef8c8eb681"
+    },
+    {
+      "id": "drpy_8a94d324e7",
+      "name": "菜狗",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_8a94d324e7.json",
+      "sha256": "63f384ec2d4bbd51645ef016500f6cc7e514b7edd3793b0543d508f389c6e64f"
+    },
+    {
+      "id": "drpy_8b427de8e6",
+      "name": "348电影网",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_8b427de8e6.json",
+      "sha256": "5fda173e3b8d5f0f34d147dcdc9b7701cb3682a75358d92616a486fa126f6988"
+    },
+    {
+      "id": "drpy_90be5dae92",
+      "name": "武享吧",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_90be5dae92.json",
+      "sha256": "58f50b963146a62ade9485ee86f98c96f5c6a240f87867b7d99c69d00e29afb5"
+    },
+    {
+      "id": "drpy_926a5faa91",
+      "name": "大师兄影视",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_926a5faa91.json",
+      "sha256": "e8de0d896ef05b5f8428b5abc6dca7715df5db66c7f0b65675303f05f521b421"
+    },
+    {
+      "id": "drpy_946dd37dca",
+      "name": "Auete",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_946dd37dca.json",
+      "sha256": "f873bb83b0c1aa164ef54126aca5b4232bac89c3fcba83f8f5e0e263b959b3e6"
+    },
+    {
+      "id": "drpy_95a3758836",
+      "name": "i275听书",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_95a3758836.json",
+      "sha256": "34914131f235b44432a96673385199a8d6b299afcfa8f6a3314beca11afc2af8"
+    },
+    {
+      "id": "drpy_9bbdc8aedb",
+      "name": "蜥蜴影视",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_9bbdc8aedb.json",
+      "sha256": "81152d9f8ab2891c92fdcde1c13558b873d98599ffe8e36ae67822f82e90b394"
+    },
+    {
+      "id": "drpy_9ecd40a3c4",
+      "name": "爱迪影视",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_9ecd40a3c4.json",
+      "sha256": "6e0bf3cdc6f4fa489694f352003fd35e348df5d0d3417fafff860debc5187cda"
+    },
+    {
+      "id": "drpy_9ef5d19c41",
+      "name": "360影视",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_9ef5d19c41.json",
+      "sha256": "a364f852b920fdbb0203a1d189238faf18f61f88259184c22b089d71253ac3cb"
+    },
+    {
+      "id": "drpy_a04e6ffd7a",
+      "name": "荐片",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_a04e6ffd7a.json",
+      "sha256": "644c3ff498accbdeca42ef8abe2f4cf52f7fb60ed1ca3ba17bc651347b6ee941"
+    },
+    {
+      "id": "drpy_a31d64d223",
+      "name": "播客",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_a31d64d223.json",
+      "sha256": "0ff882d2f6db4b20005044c8a8719caab5e0481a69960af7c09835fb0939dc70"
+    },
+    {
+      "id": "drpy_a33438a1ee",
+      "name": "蛋蛋赞",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_a33438a1ee.json",
+      "sha256": "6109d909dfb10a6f2994aa12cf063c13d0ad4dcb8aaad746a62e3894c36c3fd5"
+    },
+    {
+      "id": "drpy_adf30ca80f",
+      "name": "磁力熊[磁]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_adf30ca80f.json",
+      "sha256": "ac1748f2d14fd292a80297e5efaa5d66402c1651bc64b20a8e581579d413a378"
+    },
+    {
+      "id": "drpy_ae0ac6f162",
+      "name": "楚门影院",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_ae0ac6f162.json",
+      "sha256": "5dca6f8b14ecc821b212966a1adbe4c3fdfb6c2ed8925ab4b5a611ed5c51fad3"
+    },
+    {
+      "id": "drpy_b07e63dcaf",
+      "name": "去看吧",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_b07e63dcaf.json",
+      "sha256": "8bec56c4a4a1a43c25cedad8898d974a8fa8746a106c1803d5867e5ab8caffc0"
+    },
+    {
+      "id": "drpy_b1714105b0",
+      "name": "极影网[磁]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_b1714105b0.json",
+      "sha256": "bfbeaa68b1fbd423341ccfa4ba27505403f30a4ecf0fbcea994aadfa633faa6f"
+    },
+    {
+      "id": "drpy_be1caa34af",
+      "name": "校长影视[云盘]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_be1caa34af.json",
+      "sha256": "56ca6e680d524af75ed72b783a3059f0ef26f654461f750a3c368a6b24b535d8"
+    },
+    {
+      "id": "drpy_bf2a4cfaa9",
+      "name": "剧迷su",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_bf2a4cfaa9.json",
+      "sha256": "5f5137693ddc9c815d6c4b56b6dd85735a66f82e15e3f571f6bccdab26c0e7f9"
+    },
+    {
+      "id": "drpy_bfb55861c3",
+      "name": "厂长资源",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_bfb55861c3.json",
+      "sha256": "0640109bb1ca573c4892f9b7ef0aa3f2defe1af74dc8384296d4823618d8e90f"
+    },
+    {
+      "id": "drpy_c54ce740fe",
+      "name": "NyaFun",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_c54ce740fe.json",
+      "sha256": "c7b87e4532e541518f04adf82f2860b3dcf2a73ca0b91f4a5b5f89919379355c"
+    },
+    {
+      "id": "drpy_c6b76bb984",
+      "name": "小白菜电影",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_c6b76bb984.json",
+      "sha256": "f9d22db64c094a58c4a9e99444c61972e74d96f0753fa777c0548c652daabad7"
+    },
+    {
+      "id": "drpy_cac90886ed",
+      "name": "UrleBird[飞]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_cac90886ed.json",
+      "sha256": "da24e53330b9ea48855a4db6857b8ad7ce33bdecd057951f8577e2f95a9cb4e7"
+    },
+    {
+      "id": "drpy_cb41cff8b1",
+      "name": "磁力熊[磁]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_cb41cff8b1.json",
+      "sha256": "51404b462092a0c3b387505f31621b6aa6f19bff096b112895841b64888238ca"
+    },
+    {
+      "id": "drpy_cd7e1a7965",
+      "name": "评书随身听",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_cd7e1a7965.json",
+      "sha256": "03f4957b28728840245732864125b74db704717a2b9970edfc3ac201899f7947"
+    },
+    {
+      "id": "drpy_ce6f61624f",
+      "name": "广播迷FM",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_ce6f61624f.json",
+      "sha256": "760ab421875abb9bbf796821b139f611f52fa0310cf39c758428f50d0a30bb21"
+    },
+    {
+      "id": "drpy_d3eee6cf08",
+      "name": "奈飞狗[v2]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_d3eee6cf08.json",
+      "sha256": "5556476109e21da7b9b45eadcb8ca151515571874bd1ad1d9b9ec29a84d23206"
+    },
+    {
+      "id": "drpy_d742a91219",
+      "name": "dydhhy",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_d742a91219.json",
+      "sha256": "cb84e92728f8df9c0c455d4306174f14cf6b3fd8773effed718d738102a92ab6"
+    },
+    {
+      "id": "drpy_de3cc91688",
+      "name": "花猫TV",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_de3cc91688.json",
+      "sha256": "230e7e2509a53d7ad9f394bd1c5081264326ff3c9fff368b86040fcb258540f3"
+    },
+    {
+      "id": "drpy_df87951491",
+      "name": "88看球",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_df87951491.json",
+      "sha256": "3167e4be553c6eada90763ac50eb5bd7e175fd3e38771abae9ac80244443ed76"
+    },
+    {
+      "id": "drpy_e20c87f5d9",
+      "name": "动漫岛",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_e20c87f5d9.json",
+      "sha256": "e39f0678f8309d1cbff28ab06e16a90a305bc1d8798f62a2049eb09cb96ca8e3"
+    },
+    {
+      "id": "drpy_e6a194f442",
+      "name": "蓝光影院",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_e6a194f442.json",
+      "sha256": "1effb019245b78e131054af6222969538aa945bd76359279f3bc7cdf4583fa6a"
+    },
+    {
+      "id": "drpy_e8265d6637",
+      "name": "RRDY網",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_e8265d6637.json",
+      "sha256": "1a68364ec1b1ac642f054ebd1c19806e9b69486e1be904a1534d70622f77d4e1"
+    },
+    {
+      "id": "drpy_e8562e7126",
+      "name": "我的哔哩",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_e8562e7126.json",
+      "sha256": "dbc21a204aaa38ead68b4b349a296b70ab506d613489bd0fdc1684bb02c861bb"
+    },
+    {
+      "id": "drpy_eb0c86a58a",
+      "name": "18哈",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_eb0c86a58a.json",
+      "sha256": "d99770ed2437eef8744d11a7dff1493018a633ef82d789b7ea7c9676182b3653"
+    },
+    {
+      "id": "drpy_ed661e9dfd",
+      "name": "奇米动漫",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_ed661e9dfd.json",
+      "sha256": "72e0f6c2e902c2ff8c56c251d58190a37e2fd69498b38c06d3cf71fc8b3a9d36"
+    },
+    {
+      "id": "drpy_edd14831cc",
+      "name": "虎牙直播",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_edd14831cc.json",
+      "sha256": "cb160f78822f43eb9e9f59dda8ff9f0c9566f9b6a34aa15a28d0e01cde983c7e"
+    },
+    {
+      "id": "drpy_f022f22a4e",
+      "name": "爱看机器人",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_f022f22a4e.json",
+      "sha256": "10f4077a7b1f0ee8533ba2f24f60c915e1e6537537da1dcdd6c7ce57c0e5d4fd"
+    },
+    {
+      "id": "drpy_f2d0bce7fd",
+      "name": "中國人",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_f2d0bce7fd.json",
+      "sha256": "32bbd64a8b17c70fddb2c3da59ff2002eb01e5174dd3ea2f6561184cd7877529"
+    },
+    {
+      "id": "drpy_f648b791c1",
+      "name": "139影视",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_f648b791c1.json",
+      "sha256": "d1a9bcf531cf2dff7377cfe2d53e3d65e3c4e9ffe4534917e8aef73a70f88b9d"
+    },
+    {
+      "id": "drpy_f727d8ba42",
+      "name": "中国人线上看",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_f727d8ba42.json",
+      "sha256": "eb9034731210a8d067b5dd2718dc10f196c618da482dd0105a556a1ad546dead"
+    },
+    {
+      "id": "drpy_f85b66afbb",
+      "name": "小宝影院[飞]",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_f85b66afbb.json",
+      "sha256": "23e374a595f251d3ea34108489f9af94f06ec01da5a97a07977cd1e87f49f1ac"
+    },
+    {
+      "id": "drpy_f87dd59c69",
+      "name": "星辰",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_f87dd59c69.json",
+      "sha256": "8c4f608e445882be796533fd735c43372f9f3190ba382f95a80cd297f12dab86"
+    },
+    {
+      "id": "drpy_fff520298e",
+      "name": "相声随身听",
+      "version": "1.0.0",
+      "apiLevel": 1,
+      "engine": "js_rule",
+      "categories": [
+        "movie",
+        "tv",
+        "anime",
+        "variety"
+      ],
+      "author": "gaotianliuyun/gao",
+      "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+      "file": "plugins/drpy_fff520298e.json",
+      "sha256": "e887e0d28bf8fb4bf4a81d99184161b13ffcf82343a1faf01cedf81dff546454"
+    }
+  ]
+}

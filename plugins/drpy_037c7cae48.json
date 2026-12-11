@@ -1,0 +1,24 @@
+{
+  "id": "drpy_037c7cae48",
+  "name": "JRKAN直播",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "gaotianliuyun/gao",
+  "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+  "baseUrl": "http://www.jrkankan.com/?lan=1",
+  "priority": 139,
+  "playHeaders": {
+    "Referer": "http://www.jrkankan.com/?lan=1/"
+  },
+  "config": {
+    "jsMode": "drpy",
+    "script": "// 道长 drpy仓库 https://gitcode.net/qq_32394351/dr_py\n// 道长 drpy安卓本地搭建说明 https://code.gitlink.org.cn/api/v1/repos/hjdhnx/dr_py/blob/master/%E5%AE%89%E5%8D%93%E6%9C%AC%E5%9C%B0%E6%90%AD%E5%BB%BA%E8%AF%B4%E6%98%8E.md\n// 道长 drpy写源 模板规则说明 https://gitcode.net/qq_32394351/dr_py#%E6%A8%A1%E6%9D%BF%E8%A7%84%E5%88%99%E8%AF%B4%E6%98%8E\n// 道长 drpy写源 套模模版 https://ghproxy.net/https://raw.githubusercontent.com/hjdhnx/dr_py/main/js/%E6%A8%A1%E6%9D%BF.js\n// 道长 drpy写源 相关视频教程 https://www.youtube.com/watch?v=AK7cN-fcwm4\n// 道长 drpy写源 写源教学视频 https://t.me/fongmi_offical/54080/63553\n// 海阔下载 https://haikuo.lanzoui.com/u/GoldRiver\n// 影视TV 官方TG Drpy群 https://t.me/fongmi_offical/63689\n// 影视TV 官方TG 下载 https://t.me/fongmi_release\n\n\nvar rule = {\n    title:'JRKAN直播',\n    host:'http://www.jrkankan.com/?lan=1',\n    // JRKAN备用域名:www.jrkankan.com / www.jrkan365.com / jrsyyds.com / www.jryyds.com / jrskan.com / jrsbxj.com\n    // JRKAN网址发布:qiumi1314.com\n    url:'/fyclass',\n    searchUrl:'',\n    searchable:0,\n    quickSearch:0,\n    class_name:'全部',\n    class_url:'/',\n    //class_url:'?live',\n    headers:{\n        'User-Agent':'MOBILE_UA'\n    },\n    timeout:5000,\n    play_parse:true,\n    lazy:\"\",\n    limit:6,\n    double:false,\n    推荐:'*',\n    // 一级:'.loc_match:eq(2) ul;li:gt(1):lt(4)&&Text;img&&src;li:lt(2)&&Text;a:eq(1)&&href',//play.sportsteam333.com\n    一级:\"js:var items=[];pdfh=jsp.pdfh;pdfa=jsp.pdfa;pd=jsp.pd;var html=request(input);var tabs=pdfa(html,'body&&.d-touch');tabs.forEach(function(it){var pz=pdfh(it,'.name:eq(1)&&Text');var ps=pdfh(it,'.name:eq(0)&&Text');var pk=pdfh(it,'.name:eq(2)&&Text');var img=pd(it,'img&&src');var timer=pdfh(it,'.lab_time&&Text');var url=pd(it,'a.me&&href');items.push({desc:timer+'🏆'+ps,title:pz+'🆚'+pk,pic_url:img,url:url})});setResult(items);\",\n    二级:{\n        \"title\":\".sub_list li:lt(2)&&Text;.sub_list li:eq(0)&&Text\",\n        \"img\":\"img&&src\",\n        \"desc\":\";;;.lab_team_home&&Text;.lab_team_away&&Text\",\n        \"content\":\".sub_list ul&&Text\",\n        \"tabs\":\"js:TABS=['JRKAN直播']\",\n        \"lists\":\"js:LISTS=[];pdfh=jsp.pdfh;pdfa=jsp.pdfa;pd=jsp.pd;let html=request(input);let data=pdfa(html,'.sub_playlist&&a');TABS.forEach(function(tab){let d=data.map(function(it){let name=pdfh(it,'strong&&Text');let url=pd(it,'a&&data-play');return name+'$'+url});LISTS.push(d)});\",\n    },\n    搜索:'',\n}"
+  }
+}

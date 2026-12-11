@@ -1,0 +1,24 @@
+{
+  "id": "drpy_c54ce740fe",
+  "name": "NyaFun",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "gaotianliuyun/gao",
+  "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+  "baseUrl": "https://www.nyafun.net",
+  "priority": 142,
+  "playHeaders": {
+    "Referer": "https://www.nyafun.net/"
+  },
+  "config": {
+    "jsMode": "drpy",
+    "script": "muban.短视2.二级.img = '.detail-pic&&img&&data-src';\nvar rule = {\n    title: 'NyaFun',\n    模板:'短视2',\n    host: 'https://www.nyafun.net',\n    homeUrl:'/map.html',\n\turl: '/index.php/api/vod#type=fyclass&page=fypage',\n    class_name:'番剧&剧场',\n    class_url:'2&1',\n    detailUrl:'/bangumi/fyid.html',\n    推荐:'.border-box .public-list-box;a&&title;.lazy&&data-src;.public-list-prb&&Text;a&&href',\n    double: false, // 推荐内容是否双层定位\n}"
+  }
+}

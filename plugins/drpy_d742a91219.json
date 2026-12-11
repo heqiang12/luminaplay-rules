@@ -1,0 +1,24 @@
+{
+  "id": "drpy_d742a91219",
+  "name": "dydhhy",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "gaotianliuyun/gao",
+  "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+  "baseUrl": "http://www.dydhhy.com",
+  "priority": 149,
+  "playHeaders": {
+    "Referer": "http://www.dydhhy.com/"
+  },
+  "config": {
+    "jsMode": "drpy",
+    "script": "var rule = {\n    title: 'dydhhy',\n    host: 'http://www.dydhhy.com',\n    homeUrl: '/',\n    url: '/tag/fyclass/page/fypage?',\n    filter_url: '{{fl.class}}',\n    filter: {},\n    searchUrl: '/?s=**',\n    searchable: 2,\n    quickSearch: 1,\n    filterable: 0,\n    headers: {\n        'User-Agent': 'MOBILE_UA',\n        'Cookie': ''\n    },\n    timeout: 5000,\n    class_name: '电视剧&电影&美剧&韩剧&日剧&英剧&2023&2022&2021',\n    class_url: 'tv&movie&美剧&韩剧&日剧&英剧&2023&2022&2021',\n    play_parse: true,\n    play_json: [{\n        re: '*',\n        json: {\n            parse: 0,\n            jx: 0\n        }\n    }],\n    lazy: '',\n    limit: 6,\n    推荐: 'div.clear:gt(1):has(img);.entry-title&&Text;img&&src;;a&&href',\n    一级: 'div.clear:gt(1):has(img);.entry-title&&Text;img&&src;;a&&href',\n    二级: {\n        title: \".single-excerpt&&Text\",\n        img: \"img&&src\",\n        desc: \".entry-date&&Text\",\n        content: \"p&&Text\",\n        tabs: `js: pdfh = jsp.pdfh;\n        pdfa = jsp.pdfa;\n        pd = jsp.pd;\nTABS=[]\nlet d = pdfa(html, 'fieldset p a');\nlet tabsa = [];\nlet tabsq = [];\nlet tabsm = false;\nlet tabse = false;\nd.forEach(function(it) {\n\tlet burl = pdfh(it, 'a&&href');\n\tif (burl.startsWith(\"https://www.aliyundrive.com/s/\") || burl.startsWith(\"https://www.alipan.com/s/\")){\n\t\ttabsa.push(\"阿里雲盤\");\n\t}else if (burl.startsWith(\"https://pan.quark.cn/s/\")){\n\t\ttabsq.push(\"夸克網盤\");\n\t}else if (burl.startsWith(\"magnet\")){\n\t\ttabsm = true;\n\t}else if (burl.startsWith(\"ed2k\")){\n\t\ttabse = true;\n\t}\n});\nif (tabsm === true){\n\tTABS.push(\"磁力\");\n}\nif (tabse === true){\n\tTABS.push(\"電驢\");\n}\nif (false && tabsa.length + tabsq.length > 1){\n\tTABS.push(\"選擇右側綫路\");\n}\nlet tmpIndex;\ntmpIndex=1;\ntabsa.forEach(function(it){\n\tTABS.push(it + tmpIndex);\n\ttmpIndex = tmpIndex + 1;\n});\ntmpIndex=1;\ntabsq.forEach(function(it){\n\tTABS.push(it + tmpIndex);\n\ttmpIndex = tmpIndex + 1;\n});\nlog('xzys TABS >>>>>>>>>>>>>>>>>>' + TABS);`,\nlists: `js: log(TABS);\npdfh = jsp.pdfh;\npdfa = jsp.pdfa;\npd = jsp.pd;\nLISTS = [];\nlet d = pdfa(html, 'fieldset p a');\nlet lista = [];\nlet listq = [];\nlet listm = [];\nlet liste = [];\nd.forEach(function(it){\n\tlet burl = pdfh(it, 'a&&href');\n\tlet title = pdfh(it, 'a&&Text');\n\tlog('dygang title >>>>>>>>>>>>>>>>>>>>>>>>>>' + title);\n\tlog('dygang burl >>>>>>>>>>>>>>>>>>>>>>>>>>' + burl);\n\tlet loopresult = title + '$' + burl;\n\tif (burl.startsWith(\"https://www.aliyundrive.com/s/\") || burl.startsWith(\"https://www.alipan.com/s/\")){\n\t\tif (true){\n\t\tif (TABS.length==1){\n\t\t\tburl = \"http://127.0.0.1:9978/proxy?do=ali&type=push&confirm=0&url=\" + encodeURIComponent(burl);\n\t\t}else{\n\t\t\tburl = \"http://127.0.0.1:9978/proxy?do=ali&type=push&url=\" + encodeURIComponent(burl);\n\t\t}\n\t\t}else{\n\t\t\tburl = \"push://\" + burl;\n\t\t}\n\t\tloopresult = title + '$' + burl;\n\t\tlista.push(loopresult);\n\t}else if (burl.startsWith(\"https://pan.quark.cn/s/\")){\n\t\tif (true){\n\t\tif (TABS.length==1){\n\t\t\tburl = \"http://127.0.0.1:9978/proxy?do=quark&type=push&confirm=0&url=\" + encodeURIComponent(burl);\n\t\t}else{\n\t\t\tburl = \"http://127.0.0.1:9978/proxy?do=quark&type=push&url=\" + encodeURIComponent(burl);\n\t\t}\n\t\t}else{\n                        burl = \"push://\" + burl;\n                }\n\t\tloopresult = title + '$' + burl;\n\t\tlistq.push(loopresult);\n\t}else if (burl.startsWith(\"magnet\")){\n\t\tlistm.push(loopresult);\n\t}else if (burl.startsWith(\"ed2k\")){\n\t\tliste.push(loopresult);\n\t}\n});\nif (listm.length>0){\n\tLISTS.push(listm);\n}\nif (liste.length>0){\n\tLISTS.push(liste);\n}\nif (false && lista.length + listq.length > 1){\n\tLISTS.push([\"選擇右側綫路，或3秒後自動跳過$http://127.0.0.1:10079/delay/\"]);\n}\nlista.forEach(function(it){\n\tLISTS.push([it]);\n});\nlistq.forEach(function(it){\n\tLISTS.push([it]);\n\n});`,\n\n}, 搜索: 'div.clear:gt(0):has(img);img&&alt;img&&data-src;;a&&href',\n}\n"
+  }
+}

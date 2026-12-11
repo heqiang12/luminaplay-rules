@@ -1,0 +1,24 @@
+{
+  "id": "drpy_cac90886ed",
+  "name": "UrleBird[飞]",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "gaotianliuyun/gao",
+  "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+  "baseUrl": "https://urlebird.com",
+  "priority": 144,
+  "playHeaders": {
+    "Referer": "https://urlebird.com/"
+  },
+  "config": {
+    "jsMode": "drpy",
+    "script": "/**\n * 20240201 测试OK\n */\n\nvar rule = {\n    title:'UrleBird[飞]',\n    host:'https://urlebird.com',\n    homeUrl:'/trending/',\n    url:'fyclass/page/fypage/[fyclass/]',\n    searchUrl:'/search/?q=**',//Search @user or #hash\n    searchable:2,\n    quickSearch:0,\n    class_name:'更新&人气&热搜',\n    class_url:'videos&videos/popular&trending',\n    headers:{\n        'User-Agent':'PC_UA'\n    },\n    play_parse:true,\n    lazy:'js:let html=request(input);let rurl=html.match(/video src=\"(.*?)\"/)[1];input={parse:0,url:rurl};',\n    limit:10,\n    推荐:'*',\n    一级:\"js:var d=[];pdfh=jsp.pdfh;pdfa=jsp.pdfa;pd=jsp.pd;var list=pdfa(request(input),'body&&.thumb');list.forEach(function(it){let img=pd(it,'.img img&&data-src');if(!/jpg|jpeg|webp/.test(img)){img=pd(it,'.img img&&src')};d.push({desc:pdfh(it,'.author-name&&Text'),title:'♥'+pdfh(it,'.stats div:eq(2)&&Text')+' '+pdfh(it,'.info3--div&&Text'),pic_url:img,url:pd(it,'a:eq(-1)&&href')})});setResult(d);\",\n    二级:'*',\n    搜索:'*',\n}\n"
+  }
+}

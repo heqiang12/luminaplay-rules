@@ -1,0 +1,24 @@
+{
+  "id": "drpy_eb0c86a58a",
+  "name": "18哈",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "gaotianliuyun/gao",
+  "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+  "baseUrl": "https://sk100.tv",
+  "priority": 131,
+  "playHeaders": {
+    "Referer": "https://sk100.tv/"
+  },
+  "config": {
+    "jsMode": "drpy",
+    "script": "muban.短视2.二级.img = '.lazy&&data-src';\nmuban.短视2.二级.tab_text = 'body--i--span&&Text';\nvar rule={\n    title:'18哈',\n    模板:'短视2',\n    host:'https://sk100.tv',\n    detailUrl:'/voddetail/fyid.html',\n\tclass_name:'电影&电视剧&综艺&动漫&爽文短剧',\n    class_url:'1&2&4&3&33',\n    lazy:`js:\n        var html = JSON.parse(request(input).match(/r player_.*?=(.*?)</)[1]);\n        var url = html.url;\n        if (html.encrypt == '1') {\n            url = unescape(url)\n        } else if (html.encrypt == '2') {\n            url = unescape(base64Decode(url))\n        }\n        if (/m3u8|mp4/.test(url)) {\n            input = url\n        } else {\n            input\n        }\n    `,\n    推荐:'.public-list-box;a&&title;.lazy&&data-src;.public-list-prb&&Text;a&&href',\n}"
+  }
+}

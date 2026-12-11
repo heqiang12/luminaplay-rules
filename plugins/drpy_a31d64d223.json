@@ -1,0 +1,24 @@
+{
+  "id": "drpy_a31d64d223",
+  "name": "播客",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "gaotianliuyun/gao",
+  "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+  "baseUrl": "https://getpodcast.xyz",
+  "priority": 181,
+  "playHeaders": {
+    "Referer": "https://getpodcast.xyz/"
+  },
+  "config": {
+    "jsMode": "drpy",
+    "script": "// 无搜索\nvar rule = {\n\ttitle:'播客',\n\thost:'https://getpodcast.xyz',\n\turl: '/fyclass',\n\tsearchUrl: '',\n\tsearchable:0,\n\tquickSearch:0,\n\theaders:{\n\t\t'User-Agent': 'PC_UA'\n\t},\n\ttimeout:5000,\n\tclass_name:'播客&人文&NEWS热点&影视与读书&教育&历史&音乐&情感&有声书',\n\tclass_url:'0&1&2&3&4&5&6&7&8',\n\tcate_exclude:'',\n\tplay_parse:true,\n\tlazy:`js:\n\t\tinput = {jx:0, url:input, parse:0}\n\t`,\n\tlimit:6,\n\t推荐: `js:\n\t\tpdfh=jsp.pdfh;pdfa=jsp.pdfa;pd=jsp.pd;\n\t\tvar d = [];\n\t\tvar html = request(HOST);\n\t\tvar list = pdfa(html, 'body&&.pic_list:eq(0)&&li');\n\t\tlist.forEach(it => {\n\t\t\td.push({\n\t\t\t\ttitle: pdfh(it, '.title&&Text'),\n\t\t\t\tpic_url: pdfh(it, 'img&&src'),\n\t\t\t\turl: pd(it, 'a&&href') + '|' + pdfh(it, '.title&&Text') + '|' + pdfh(it, 'img&&src')\n\t\t\t});\n\t\t})\n\t\tsetResult(d);\n\t`,\n\t一级: `js:\n\t\tpdfh=jsp.pdfh;pdfa=jsp.pdfa;pd=jsp.pd;\n\t\tvar d = [];\n\t\tvar html = request(HOST);\n\t\tvar list = pdfa(html, 'body&&.pic_list:eq(list_idx)&&li'.replace(\"list_idx\", MY_CATE));\n\t\tlist.forEach(it => {\n\t\t\td.push({\n\t\t\t\ttitle: pdfh(it, '.title&&Text'),\n\t\t\t\tpic_url: pdfh(it, 'img&&src'),\n\t\t\t\turl: pd(it, 'a&&href') + '|' + pdfh(it, '.title&&Text') + '|' + pdfh(it, 'img&&src')\n\t\t\t});\n\t\t})\n\t\tsetResult(d);\n\t`,\n\t二级: `js:\n        pdfh=jsp.pdfh;pdfa=jsp.pdfa;pd=jsp.pd;\n\t\tlet purl = input.split('|')[0];\n\t\tlet title = input.split('|')[1];\n\t\tlet pic = input.split('|')[2];\n\t\tvar html = request(purl);\n\t\tlet d = [];\n\t\tVOD = {};\n\t\tVOD.vod_name = title;\n\t\tVOD.vod_pic = pic;\n\t\tif (typeof play_url === 'undefined') {\n            var play_url = ''\n        }\n        let episodes = pdfa(html, 'body&&item');\n\t\tlog('episodes =========>'+episodes);\n\t\tlet vod_play_url = episodes.map(function(it) {\n\t\t\tlet ititle = it.match(/<title>(.*?)<\\\\/title>/)[1].replace(/&lt;!\\\\[CDATA\\\\[|\\\\]\\\\]&gt;||<!\\\\[CDATA\\\\[|\\\\]\\\\]>/g, '');\n\t\t\tlet iurl = pdfh(it, 'enclosure&&url');\n\t\t\treturn ititle + '$' + iurl\n        }).join('#')\n        VOD.vod_play_from = '道长在线';\n        VOD.vod_play_url = vod_play_url\n\t`,\n\t搜索:'',\n}"
+  }
+}

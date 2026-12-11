@@ -1,0 +1,24 @@
+{
+  "id": "drpy_90be5dae92",
+  "name": "武享吧",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "gaotianliuyun/gao",
+  "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+  "baseUrl": "https://www.hula8.net",
+  "priority": 189,
+  "playHeaders": {
+    "Referer": "https://www.hula8.net/"
+  },
+  "config": {
+    "jsMode": "drpy",
+    "script": "var rule = {\n\ttitle:'武享吧',\n\thost:'https://www.hula8.net',\n\turl: '/fyclass/page/fypage',\n\tsearchUrl: '/page/fypage/?s=**',\n\tsearchable:2,\n\tquickSearch:0,\n\theaders:{\n\t\t'User-Agent': 'PC_UA',\n\t\t'Referer': 'https://www.hula8.net/',\n\t\t'Cookie':'esc_search_captcha=1;result=12'\n\t},\n\ttimeout:5000,//网站的全局请求超时,默认是3000毫秒\n\tclass_parse: '#menu-xinjian&&li;a&&Text;a&&href;net/(.*)',\n\tplay_parse:true,\n\tcate_exclude:'首 页|赛事预告|美国格斗赛|亚洲格斗赛|其他格斗赛|日本搏击赛|裸拳赛',\n\tlimit:6,\n\t推荐: 'div.apc-grid-item;*;*;.views&&Text;a&&href',\n\t一级: '.site-main&&article;img&&alt;img&&data-original;.grid-inf-l&&Text;a&&href',\n\t二级: {\n\t\t\"title\": \"h1&&Text;.module-info-tag&&Text\",\n\t\t\"img\": \".aligncenter&&data-original\",\n\t\t\"desc\": \";;;.views:eq(0)&&Text;\",\n\t\t\"content\": \"h1&&Text\",\n\t\t\"tabs\": \"js:TABS=['道长在线']\",\n\t\t\"lists\": `js:\n\t\t\tvar html = JSON.parse(request(input).match(/var bevideo_vids_.*?=({[\\\\s\\\\S]*?});/)[1]);\n\t\t\tlet list = [];\n\t\t\tlist = html.m3u8dplayer.map(function(item) {\n\t\t\t\treturn item.pre + \"$\" + item.video\n\t\t\t});\n\t\t\tLISTS = [list];\n\t\t`\n\t},\n\t搜索: '*;*;*;.entry-meta&&Text;*',\n}"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "drpy_ce6f61624f",
+  "name": "广播迷FM",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "gaotianliuyun/gao",
+  "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+  "baseUrl": "http://www.guangbomi.com",
+  "priority": 176,
+  "playHeaders": {
+    "Referer": "http://www.guangbomi.com/"
+  },
+  "config": {
+    "jsMode": "drpy",
+    "script": "var rule = {\n\ttitle:'广播迷FM',\n\thost:'http://www.guangbomi.com',\n    编码:'gbk',\n    搜索编码:'gbk',\n\turl: '/fyfilter.html?page=fypage',\n\tfilter_url:'{{fl.cateId}}',\n\tfilter:{\n\t\t\"live\":[{\"key\":\"cateId\",\"name\":\"按类型\",\"value\":[{\"n\":\"新闻综合\",\"v\":\"fmlist20\"},{\"n\":\"交通\",\"v\":\"fmlist58\"},{\"n\":\"音乐\",\"v\":\"fmlist57\"},{\"n\":\"经济\",\"v\":\"fmlist56\"},{\"n\":\"生活\",\"v\":\"fmlist59\"},{\"n\":\"文艺\",\"v\":\"fmlist60\"},{\"n\":\"都市\",\"v\":\"fmlist61\"},{\"n\":\"故事\",\"v\":\"fmlist62\"},{\"n\":\"旅游\",\"v\":\"fmlist63\"},{\"n\":\"乡村\",\"v\":\"fmlist64\"},{\"n\":\"娱乐\",\"v\":\"fmlist65\"},{\"n\":\"戏曲\",\"v\":\"fmlist66\"},{\"n\":\"体育\",\"v\":\"fmlist67\"},{\"n\":\"评书相声\",\"v\":\"fmlist69\"},{\"n\":\"青少科教\",\"v\":\"fmlist70\"},{\"n\":\"网络台\",\"v\":\"fmlist113\"},{\"n\":\"汽车\",\"v\":\"fmlist134\"},{\"n\":\"其他\",\"v\":\"fmlist135\"}]}],\n\t\t\"tv\":[{\"key\":\"cateId\",\"name\":\"按类型\",\"value\":[{\"n\":\"卫视台\",\"v\":\"tvlist200\"},{\"n\":\"省台\",\"v\":\"tvlist220\"},{\"n\":\"市台\",\"v\":\"tvlist221\"},{\"n\":\"区县台\",\"v\":\"tvlist222\"},{\"n\":\"新闻综合\",\"v\":\"tvlist201\"},{\"n\":\"财经\",\"v\":\"tvlist202\"},{\"n\":\"综艺\",\"v\":\"tvlist203\"},{\"n\":\"体育\",\"v\":\"tvlist204\"},{\"n\":\"影视\",\"v\":\"tvlist205\"},{\"n\":\"公共\",\"v\":\"tvlist206\"},{\"n\":\"都市\",\"v\":\"tvlist207\"},{\"n\":\"少儿\",\"v\":\"tvlist208\"},{\"n\":\"科教\",\"v\":\"tvlist209\"},{\"n\":\"记录\",\"v\":\"tvlist211\"},{\"n\":\"动漫\",\"v\":\"tvlist212\"},{\"n\":\"生活\",\"v\":\"tvlist213\"},{\"n\":\"法制\",\"v\":\"tvlist214\"},{\"n\":\"军事\",\"v\":\"tvlist215\"},{\"n\":\"文旅\",\"v\":\"tvlist216\"},{\"n\":\"农科\",\"v\":\"tvlist217\"},{\"n\":\"数字电视\",\"v\":\"tvlist218\"}]}]\n\t},\n\tfilter_def:{\n\t\tlive:{cateId:'fmlist20'},\n\t\ttv:{cateId:'tvlist201'}\n\t},\n\tsearchUrl: '/index.php?m=search&c=index&a=init&siteid=1&typeid=54&q=**&page=fypage',\n\tsearchable:2,\n\tquickSearch:0,\n\tfilterable:1,\n\theaders:{\n\t\t'User-Agent': 'MOBILE_UA'\n\t},\n\ttimeout:5000,\n    class_name:'听广播&看电视',\n    class_url:'live&tv',\n\tplay_parse:true,\n\tlazy:'js:var purl=jsp.pdfh(request(input), \".playcode&&iframe&&src\");if(/tingtingfm/.test(purl)){purl=\"http://www.guangbomi.com\"+purl};input= {jx:0,url:purl,parse:1,header:JSON.stringify({\"referer\":\"http://www.guangbomi.com/\"})}',\n\tlimit:6,\n\t推荐: '.ax-split-3;ul&&.ax-grid-block;*;.radio-icon&&src;.radio-icon&&alt;*',\n\tdouble: true,\n\t一级: '.ax-split-2&&li;.radio-title&&Text;;;a&&href',\n\t二级: {\n\t\t\"title\": \"h1&&Text;.ax-breadcrumb:eq(1)&&Text\",\n\t\t\"img\": \"\",\n\t\t\"desc\": \";;;;.ax-des:eq(0)&&Text\",\n\t\t\"content\": \".ax-ignore:eq(0)&&Text\",\n\t\t\"重定向\": \"js:let url = jsp.pd(html,'#play&&iframe&&src');log('重定向到:'+url);html = request(url)\",\n\t\t\"tabs\": \"js:TABS=['信号源']\",\n\t\t\"lists\": \"div:eq(1)&&a\"\n\t},\n\t搜索: 'body .ax-item-block;.ax-title&&Text;.ax-img&&style;.ax-color-des:eq(1)&&Text;*',\n}"
+  }
+}

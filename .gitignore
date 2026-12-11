@@ -1,0 +1,8 @@
+# 成人向规则包：仅本地使用，不推送
+plugins_adult/
+index_adult.json
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,24 @@
+{
+  "id": "drpy_f727d8ba42",
+  "name": "中国人线上看",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "gaotianliuyun/gao",
+  "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+  "baseUrl": "https://chinaqtv.co",
+  "priority": 154,
+  "playHeaders": {
+    "Referer": "https://chinaqtv.co/"
+  },
+  "config": {
+    "jsMode": "drpy",
+    "script": "var rule = {\n\ttitle: '中国人线上看',\n\thost: 'https://chinaqtv.co',\n\turl: '/vodtype/fyclass.html',\n\t//https://chinaqtv.co/vodsearch/.html?wd=4\n\tsearchUrl: '/vodsearch/.html?wd=**',\n\tsearchable: 2,//是否启用全局搜索,\n\tquickSearch: 0,//是否启用快速搜索,\n\tfilterable: 0,//是否启用分类筛选,\n\theaders: { 'User-Agent': 'MOBILE_UA' },\n\tclass_parse: '.menu-list&&li:gt(0);a&&Text;a&&href;/(\\\\d+).html',\n\tplay_parse: true,\n\tpagecount: {\"13\":1,\"14\":1,\"15\":1,\"20\":1,\"21\":1,\"22\":1,\"3\":1},\n\tlazy: '',\n\tlimit: 6,\n\t推荐: 'body&&.content;div.drama;*;*;*;*',\n\tdouble: true,\n\t一级: '.content&&div.drama;.title&&Text;.imgcover&&style;p&&Text;a&&href',\n\t二级: {\n\t\t\"title\": \".title&&Text\",\n\t\t\"content\": \"pre&&Text\",\n\t\t\"tabs\": \"div.title:contains(片源)\",\n\t\t\"tab_text\": \"body&&Text\",\n\t\t\"lists\": \"div.episode.sizing&&ul:eq(#id) li\"\n\t},\n}"
+  }
+}

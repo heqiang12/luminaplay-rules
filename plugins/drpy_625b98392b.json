@@ -1,0 +1,24 @@
+{
+  "id": "drpy_625b98392b",
+  "name": "团长资源",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "gaotianliuyun/gao",
+  "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+  "baseUrl": "https://t-rex.tzfile.com",
+  "priority": 166,
+  "playHeaders": {
+    "Referer": "https://t-rex.tzfile.com/"
+  },
+  "config": {
+    "jsMode": "drpy",
+    "script": "var rule = {\n\ttitle:'团长资源',\n\thost:'https://t-rex.tzfile.com',\n\thomeUrl:'/',\n\turl: '/fyclass/page/fypage?',\n\tfilter_url:'{{fl.class}}',\n\tfilter:{\n\t},\n\tsearchUrl: '/?s=**&type=post',\n\tsearchable:2,\n\tquickSearch:0,\n\tfilterable:0,\n\theaders:{\n\t\t'User-Agent': 'PC_UA',\n\t\t'Accept': '*/*',\n\t\t'Referer': 'https://t-rex.tzfile.com/'\n\t},\n\t图片来源:'@Headers={\"Accept\":\"*/*\",\"Referer\":\"https://t-rex.tzfile.com/\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4638.54 Safari/537.36\"}',\n\ttimeout:5000,\n\tclass_name:'电影&电视剧&动画&纪录片演唱会&真人秀综艺',\n\tclass_url:'movies&tvshow&animation&faction&show',\n\tplay_parse:true,\n\tplay_json:[{\n\t\tre:'*',\n\t\tjson:{\n\t\t\tparse:0,\n\t\t\tjx:0\n\t\t}\n\t}],\n\tlazy:'',\n\tlimit:6,\n\t推荐:'*',\n\t一级:`js:\npdfh=jsp.pdfh;pdfa=jsp.pdfa;pd=jsp.pd;\nlet d = [];\nlog(\"tzfiles input>>>>>>>>>>>>>>\"+input);\nlet html = request(input);\n//log(\"tzfiles 1level html>>>>>>>>>>>>>>\"+html);\nlet list = pdfa(html, '#primary-home ul li:has(img)');\nlist.forEach(function(it) {\n\td.push({\n\t\ttitle: pdfh(it, 'img&&alt'),\n\t\tdesc: pdfh(it, 'div.post-info .post-list-cat&&Text'),\n\t\tpic_url: 'http://127.0.0.1:10079/i/0/s/'+pd(it, 'img&&src', HOST),\n\t\turl: pd(it, 'a&&href', HOST)\n\t});\n})\nsetResult(d);\n`,\n\t二级:{\n\t\ttitle:\"#primary-home h1&&Text\",\n\t\timg:\"#primary-home article div.entry-content img&&src\",\n\t\tdesc:\"#primary-home .post-meta li.single-date&&Text\",\n\t\tcontent:\"#primary-home article .entry-content&&Text\",\n\t\ttabs:`js:\npdfh=jsp.pdfh;pdfa=jsp.pdfa;pd=jsp.pd;\nTABS=[];\nlet d = pdfa(html, '#primary-home article div.entry-content p');\nlet tabsq=[];\nd.forEach(function(it) {\n\tlet purl = pd(it, 'a&&href', HOST);\n\tif (purl.includes(\"pan.quark.cn\")){\n\t\ttabsq.push(\"夸克網盤\");\n\t} else if (burl.startsWith(\"https://www.aliyundrive.com/s/\") || burl.startsWith(\"https://www.alipan.com/s/\")){\n\t\ttabsq.push(\"阿里雲盤\");\n\t}\n});\nif (tabsq.length==1){\n\tTABS=tabsq;\n}else{\n\tlet tmpIndex=1;\n\ttabsq.forEach(function(it){\n\t\tTABS.push(it+tmpIndex);\n\t\ttmpIndex++;\n\t});\n}\nlog('tzfile TABS >>>>>>>>>>>>>>>>>>' + TABS);\n`,\n\t\tlists:`js:\nlog(TABS);\nLISTS=[];\npdfh=jsp.pdfh;pdfa=jsp.pdfa;pd=jsp.pd;\nlet d = pdfa(html, '#primary-home article div.entry-content p');\nd.forEach(function(it) {\n\tlet purl = pd(it, 'a&&href', HOST);\n\tif (/(pan.quark.cn|www.aliyundrive.com|www.alipan.com)/.test(purl)){\n\t\tlet type=\"ali\";\n\t\tif (purl.includes(\"pan.quark.cn\")){\n\t\t\ttype=\"quark\";\n\t\t} else if (purl.includes(\"www.aliyundrive.com\") || purl.includes(\"www.alipan.com\")){\n\t\t\ttype=\"ali\";\n\t \t}\n\t\tlet confirm=\"\";\n\t\tif (TABS.length==1){\n\t\t\tconfirm=\"&confirm=0\";\n\t\t}\n\t\tLISTS.push([purl+'$'+'http://127.0.0.1:9978/proxy?do='+type+'&type=push'+confirm+'&url='+encodeURIComponent(purl)]);\n\t}\n});\n`,\n\n\t},\n\t搜索:`js:\n//'#primary-home ul li:has(img);img&&alt;img&&src;div.post-info .post-list-cat&&Text;a&&href',\npdfh=jsp.pdfh;pdfa=jsp.pdfa;pd=jsp.pd;\nlet html = request(input);\nlet d=[];\nlet dlist = pdfa(html, '#primary-home ul li:has(img)');\ndlist.forEach(function(it){\n\tlet title=pdfh(it, 'img&&alt');\n\tif (title.includes(KEY)){\n\t\tif (searchObj.quick === true){\n\t\t\ttitle = KEY;\n\t\t}\n\t\tlet img='http://127.0.0.1:10079/i/0/s/' + pd(it, 'img&&src',HOST);\n\t\tlet content=pdfh(it, 'div.text_info h2&&Text');\n\t\tlet url=pd(it, 'a&&href', HOST);\n\t\tlet desc=pdfh(it, 'p.info&&Text');\n\t\td.push({\n\t\t\ttitle:title,\n\t\t\timg:img,\n\t\t\tcontent:content,\n\t\t\tdesc:desc,\n\t\t\turl:url\n\t\t\t})\n\t}\n});\nsetResult(d);\n`,\n}\n"
+  }
+}

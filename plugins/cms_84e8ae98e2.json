@@ -1,0 +1,32 @@
+{
+  "id": "cms_84e8ae98e2",
+  "name": "360资源",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "cms_json",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "community",
+  "description": "标准苹果CMS JSON 采集源",
+  "baseUrl": "https://360zyzz.com/api.php/provide/vod",
+  "priority": 104,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+  },
+  "playHeaders": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+  },
+  "config": {
+    "sourceFormat": "cms_json",
+    "searchPath": "?ac=detail&wd=@keyword",
+    "detailPath": "?ac=detail&ids=@id",
+    "preferredRoutes": [
+      "m3u8",
+      "mp4"
+    ]
+  }
+}

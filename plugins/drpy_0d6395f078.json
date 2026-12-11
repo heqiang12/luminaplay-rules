@@ -1,0 +1,24 @@
+{
+  "id": "drpy_0d6395f078",
+  "name": "meow.tg[搜]",
+  "version": "1.0.0",
+  "apiLevel": 1,
+  "engine": "js_rule",
+  "categories": [
+    "movie",
+    "tv",
+    "anime",
+    "variety"
+  ],
+  "author": "gaotianliuyun/gao",
+  "description": "DRPY2 跨平台 JS 规则（脚本内嵌，无需联网拉取）",
+  "baseUrl": "https://meow.tg",
+  "priority": 151,
+  "playHeaders": {
+    "Referer": "https://meow.tg/"
+  },
+  "config": {
+    "jsMode": "drpy",
+    "script": "var rule = {\n\ttitle:'meow.tg[搜]',\n\thost:'https://meow.tg',\n\thomeUrl:'/',\n\turl:'*',\n\tfilter_url:'{{fl.class}}',\n\tfilter:{\n\t},\n\tsearchUrl: '/api/results/query?page=fypage&perPage=20&keyword=**',\n\tsearchable:2,\n\tquickSearch:0,\n\tfilterable:0,\n\theaders:{\n\t\t'User-Agent': PC_UA,\n\t\t'Accept': '*/*',\n\t\t'Referer': 'https://meow.tg/',\n\t},\n\ttimeout:5000,\n\tclass_name:'',\n\tclass_url:'',\n\tplay_parse:true,\n\tplay_json:[{\n\t\tre:'*',\n\t\tjson:{\n\t\t\tparse:0,\n\t\t\tjx:0\n\t\t}\n\t}],\n\tlazy:'',\n\tlimit:6,\n\t推荐:'',\n\t一级:'',\n\t二级:`js:\nVOD.vod_play_from = \"雲盤\";\nVOD.vod_remarks = detailUrl;\nVOD.vod_actor = \"沒有二級，只有一級鏈接直接推送播放\";\nVOD.vod_content = MY_URL;\nVOD.vod_play_url = \"雲盤$\" + detailUrl;\n`,\n\t搜索:`js:\npdfh=jsp.pdfh;pdfa=jsp.pdfa;pd=jsp.pd;\nlet newurl = rule.homeUrl + 'api/results/query?page=' + MY_PAGE+ '&perPage=20&keyword=' + encodeURIComponent(KEY);\nlet _fetch_params = JSON.parse(JSON.stringify(rule_fetch_params));\nlog(\"meow search param>>>>>>>>>>>>>>>\" + JSON.stringify(_fetch_params));\nlet new_html=request(newurl, _fetch_params);\nlet json=JSON.parse(new_html);\nlet d=[];\nfor(const it in json.finalList){\n\tif (json.finalList.hasOwnProperty(it)){\n\t\t//log(\"meow search it>>>>>>>>>>>>>>>\" + JSON.stringify(json.finalList[it]));\n\t\tlet text = json.finalList[it][\"results\"][\"text\"];\n\t\tlet high = json.finalList[it][\"results\"][\"highLight\"];\n\t\tif (/(www.aliyundrive.com|pan.quark.cn|www.alipan.com)/.test(text)){\n\t\t\ttext = text;\n\t\t}else if (/(www.aliyundrive.com|pan.quark.cn|www.alipan.com)/.test(high)){\n\t\t\ttext = high;\n\t\t}else{\n\t\t\ttext = \"\";\n\t\t}\n\t\tif (text.length>0){\n\t\t\tlet title = \"\";\n\t\t\tif (/.*名称(:|：)([^\\\\n]*)/.test(text)){\n\t\t\t\ttitle = text.match(/.*名称(:|：)([^\\\\n]*)/)[2].trim();\n\t\t\t}\n\t\t\tlet content = \"\";\n\t\t\tif (/.*描述(:|：)([^\\\\n]*)/.test(text)){\n\t\t\t\tcontent = text.match(/.*描述(:|：)([^\\\\n]*)/)[2].trim();\n\t\t\t}\n\t\t\tlet desc = json.finalList[it][\"source\"][\"name_zh\"];\n\t\t\tlet img = json.finalList[it][\"source\"][\"avatar\"];\n\t\t\tlet matches = text.match(/(www.aliyundrive.com|pan.quark.cn|www.alipan.com)([\\\\/0-9a-zA-Z\\\\+\\\\-_]*)/);\n\t\t\tlet burl = \"https://\" + matches[1] + matches[2];\n\t\t\tif (title.includes(KEY)){\n\t\t\t\tlog(\"meow search title,url,img>>>>>>>>>>>>>>>\" + title + \",[\" + burl + \"], \" + img);\n\t\t\t\tif (searchObj.quick === true){\n\t\t\t\t\ttitle = KEY;\n\t\t\t\t}\n\t\t\t\td.push({\n\t\t\t\t\ttitle:title,\n\t\t\t\t\timg:img,\n\t\t\t\t\tcontent:content,\n\t\t\t\t\tdesc:desc,\n\t\t\t\t\turl:'push://'+burl\n\t\t\t\t});\n\t\t\t}\n\t\t}\n\t}\n}\nsetResult(d);\n`,\n}\n"
+  }
+}
